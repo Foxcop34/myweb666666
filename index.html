@@ -3,8 +3,104 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>提瓦特大陆 · 尘世七国全纪元编年史</title>
+  <title>提瓦特与星海 · 全纪元编年史与 3D 宇宙星图</title>
   <link rel="stylesheet" href="assets/css/main.css" />
+  <style>
+    /* 3D Cosmic Atlas Layout */
+    .atlas-shell {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    @media (max-width: 980px) { .atlas-shell { grid-template-columns: 1fr; } }
+    .atlas-viewport {
+      position: relative;
+      height: 560px;
+      border-radius: 10px;
+      border: 1px solid var(--line-strong);
+      background: radial-gradient(circle at 50% 48%, #161d36 0%, #070a12 72%);
+      overflow: hidden;
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.65);
+    }
+    .atlas-hud {
+      position: absolute;
+      top: 14px; left: 14px; right: 14px;
+      display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      pointer-events: none; z-index: 6;
+    }
+    .atlas-hud-chip {
+      pointer-events: auto;
+      padding: 5px 11px; border-radius: 4px; font-size: 11.5px;
+      background: rgba(7, 10, 18, 0.78); border: 1px solid var(--line);
+      color: var(--gold-light); backdrop-filter: blur(8px);
+    }
+    .atlas-quickbar {
+      position: absolute; bottom: 14px; left: 14px; right: 14px;
+      display: flex; gap: 6px; flex-wrap: wrap; z-index: 6;
+    }
+    .atlas-qbtn {
+      padding: 5px 10px; border-radius: 4px; font-size: 11.5px; cursor: pointer;
+      background: rgba(7, 10, 18, 0.82); border: 1px solid var(--line);
+      color: var(--ink-dim); transition: all 0.18s;
+    }
+    .atlas-qbtn:hover, .atlas-qbtn.active {
+      color: #fff; border-color: var(--gold); background: rgba(220, 194, 138, 0.2);
+    }
+    .atlas-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .atlas-banner {
+      width: 100%; height: 150px; object-fit: cover; border-radius: 6px;
+      border: 1px solid var(--line); margin-bottom: 16px;
+    }
+    .atlas-facts {
+      list-style: none; margin: 12px 0 18px; padding-left: 14px;
+      border-left: 2px solid var(--accent);
+    }
+    .atlas-facts li { font-size: 13px; color: #ddd7cb; padding: 4px 0; }
+    .mini-avatar-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    .mini-avatar-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 3px 10px 3px 3px; border-radius: 999px; cursor: pointer;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line);
+      color: var(--gold-light); font-size: 12px; transition: all 0.18s;
+    }
+    .mini-avatar-btn img {
+      width: 26px; height: 26px; border-radius: 50%; object-fit: cover;
+      background: #141928;
+    }
+    .mini-avatar-btn:hover { border-color: var(--gold); background: rgba(220, 194, 138, 0.18); }
+
+    /* Factions Grid */
+    .faction-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .faction-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--f-color, var(--gold));
+      border-radius: 8px;
+      padding: 20px;
+      transition: transform 0.22s, border-color 0.22s;
+    }
+    .faction-card:hover { transform: translateY(-4px); border-color: var(--f-color, var(--gold)); }
+    .faction-head {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 6px;
+    }
+    .faction-name { font-family: var(--serif); font-size: 20px; font-weight: 700; color: #fff; }
+    .faction-reg { font-size: 11.5px; padding: 2px 8px; border-radius: 3px; background: rgba(255,255,255,0.06); color: var(--f-color, var(--gold)); }
+    .faction-belief { font-size: 12.5px; color: var(--gold); margin-bottom: 10px; }
+    .faction-desc { font-size: 13.5px; color: #cbc5ba; line-height: 1.7; margin-bottom: 12px; }
+  </style>
 </head>
 <body data-theme="geo">
   <canvas id="starfield"></canvas>
@@ -12,90 +108,109 @@
   <header class="site-nav">
     <a class="nav-brand" href="#top">
       <span class="nav-brand-diamond"></span>
-      <span>提瓦特大陆</span>
+      <span>提瓦特与星海</span>
     </a>
     <nav class="nav-links">
-      <a class="nav-link active" href="#nations">尘世七国</a>
+      <a class="nav-link active" href="#atlas3d">3D 星海地图</a>
+      <a class="nav-link" href="#nations">八大疆域</a>
+      <a class="nav-link" href="#factions">各方势力</a>
       <a class="nav-link" href="#chronicle">魔神任务</a>
       <a class="nav-link" href="#roster">全角色图鉴</a>
-      <a class="nav-link" href="web/maps.html">互动大地图</a>
-      <a class="nav-link" href="https://wangyuhanabc.gitee.io/cs2109/" target="_blank" rel="noopener">CS2109</a>
-      <a class="nav-link" href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">314 主页</a>
     </nav>
   </header>
 
   <!-- Cinematic Hero -->
   <section class="hero" id="top">
-    <div class="hero-bg" id="heroBg" style="background-image: url('image/hello.png');"></div>
+    <div class="hero-bg" id="heroBg" style="background-image: url('assets/img/regions/snezhnaya.png');"></div>
     <div class="hero-vignette"></div>
 
     <div class="container hero-center">
-      <div class="ornament-kicker">TEYVAT CHRONICLE · 1.0 — 6.5</div>
-      <h1 class="hero-title">提瓦特大陆</h1>
-      <p class="hero-sub">尘世七国疆域 · 魔神任务主线编年 · 全角色星海图鉴</p>
+      <div class="ornament-kicker">TEYVAT &amp; THE SEA OF STARS · 1.0 — 7.3</div>
+      <h1 class="hero-title">提瓦特与星海</h1>
+      <p class="hero-sub">尘世七国与挪德卡莱 · 虚假之天与域外星球 · 各方势力与魔神任务编年</p>
 
       <div class="hero-cta-row">
-        <a class="btn-primary" href="#nations">踏上七国之旅</a>
-        <a class="btn-ghost" href="#chronicle">纵览魔神任务</a>
+        <a class="btn-primary" href="#atlas3d">开启 3D 宇宙星图</a>
+        <a class="btn-ghost" href="#factions">览阅各方势力</a>
         <a class="btn-ghost" href="#roster">检索全角色图鉴</a>
       </div>
 
       <div class="hero-metrics">
-        <div class="metric-item">
-          <div class="metric-num" id="statRegions">7</div>
-          <div class="metric-lbl">已开放国度与边疆</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num" id="statChapters">8</div>
-          <div class="metric-lbl">魔神任务主线篇章</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num" id="statChars">100+</div>
-          <div class="metric-lbl">实装可玩角色</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num">1.0 – 6.5</div>
-          <div class="metric-lbl">蒙德至空月之歌</div>
-        </div>
+        <div class="metric-item"><div class="metric-num" id="statRegions">8</div><div class="metric-lbl">尘世疆域</div></div>
+        <div class="metric-item"><div class="metric-num" id="statCosmos">7</div><div class="metric-lbl">星海天体与界域</div></div>
+        <div class="metric-item"><div class="metric-num" id="statFactions">12</div><div class="metric-lbl">核心阵营势力</div></div>
+        <div class="metric-item"><div class="metric-num" id="statChars">127</div><div class="metric-lbl">实装角色头像全收录</div></div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter 1: Seven Nations & Regions -->
-  <section class="section" id="nations">
+  <!-- Section 1: 3D Interactive Cosmic & Teyvat Atlas -->
+  <section class="section" id="atlas3d">
     <div class="container">
       <div class="section-head">
-        <div class="ornament-kicker">SEVEN NATIONS &amp; FRONTIERS</div>
-        <h2 class="section-title">尘世七国 · 疆域画卷</h2>
-        <p class="section-lead">从果酒湖畔的自由之风到挪德卡莱的霜月永夜，切换国度探索神明理想、代表子区域与关联主线。</p>
+        <div class="ornament-kicker">3D COSMIC &amp; TEYVAT ATLAS</div>
+        <h2 class="section-title">3D 星海与提瓦特交互星图</h2>
+        <p class="section-lead">拖拽旋转视角、滚轮缩放星海，点击 3D 星球或提瓦特表面的发光锚点，探索虚假之天、三相古月与域外星球。</p>
       </div>
 
+      <div class="atlas-shell">
+        <div class="atlas-viewport" id="atlas3dBox">
+          <div class="atlas-hud">
+            <span class="atlas-hud-chip">🖱️ 拖拽旋转 · 滚轮缩放 · 点击星体/锚点</span>
+            <span class="atlas-hud-chip" id="atlasSelectedHint">当前聚焦：提瓦特星球</span>
+          </div>
+          <div class="atlas-quickbar" id="atlasQuickbar"></div>
+        </div>
+        <aside class="atlas-panel" id="atlasPanel"></aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Eight Regions & Official Banners -->
+  <section class="section" id="nations" style="padding-top: 24px;">
+    <div class="container">
+      <div class="section-head">
+        <div class="ornament-kicker">EIGHT REALMS OF TEYVAT</div>
+        <h2 class="section-title">尘世七国与挪德卡莱 · 疆域画卷</h2>
+        <p class="section-lead">覆盖蒙德、璃月、稻妻、须弥、枫丹、纳塔、挪德卡莱与至冬全八大区域。</p>
+      </div>
       <div class="nation-tabs" id="nationTabs"></div>
       <div class="nation-stage" id="nationStage"></div>
     </div>
   </section>
 
-  <!-- Chapter 2: Main Storyline (Archon Quests) -->
-  <section class="section" id="chronicle" style="padding-top: 28px;">
+  <!-- Section 3: Major Factions -->
+  <section class="section" id="factions" style="padding-top: 24px;">
     <div class="container">
       <div class="section-head">
-        <div class="ornament-kicker">ARCHON QUESTS</div>
-        <h2 class="section-title">魔神任务 · 主线编年史</h2>
-        <p class="section-lead">从《捕风的异乡人》到《空月之歌》，完整串联提瓦特核心剧情脉络、世界真相与登场角色。</p>
+        <div class="ornament-kicker">MAJOR FACTIONS</div>
+        <h2 class="section-title">提瓦特与星海 · 各方势力谱系</h2>
+        <p class="section-lead">从各国执政体系到霜月之子、执灯人、愚人众、魔女会与深渊教团，点击代表角色头像直达档案。</p>
       </div>
+      <div class="faction-grid" id="factionGrid"></div>
+    </div>
+  </section>
 
+  <!-- Section 4: Archon Quests Chronicle (1.0 -> 7.3) -->
+  <section class="section" id="chronicle" style="padding-top: 24px;">
+    <div class="container">
+      <div class="section-head">
+        <div class="ornament-kicker">ARCHON QUESTS · 1.0 — 7.3</div>
+        <h2 class="section-title">魔神任务 · 主线编年史</h2>
+        <p class="section-lead">从《捕风的异乡人》到挪德卡莱《空月之歌》与至冬终章《她所眷爱的世界》。</p>
+      </div>
       <div class="timeline-rail" id="timelineRail"></div>
       <div class="story-dossier" id="storyDossier"></div>
     </div>
   </section>
 
-  <!-- Chapter 3: Complete Playable Character Encyclopedia -->
-  <section class="section" id="roster" style="padding-top: 28px;">
+  <!-- Section 5: Complete Playable Character Roster (127 Avatars) -->
+  <section class="section" id="roster" style="padding-top: 24px;">
     <div class="container">
       <div class="section-head">
         <div class="ornament-kicker">CHARACTER ENCYCLOPEDIA</div>
-        <h2 class="section-title">提瓦特全角色图鉴</h2>
-        <p class="section-lead">收录蒙德、璃月、稻妻、须弥、枫丹、纳塔、挪德卡莱及异界全部实装角色，点击卡片即可查阅档案与关联主线。</p>
+        <h2 class="section-title">全角色星海图鉴</h2>
+        <p class="section-lead">收录蒙德至至冬与域外星海共 127 位实装角色官方头像，支持国度、元素、星级与关键词实时筛选。</p>
       </div>
 
       <div class="roster-controls">
@@ -118,7 +233,7 @@
     </div>
   </section>
 
-  <!-- Character Chronicle Modal -->
+  <!-- Character Modal -->
   <div class="modal-backdrop" id="charModal" role="dialog" aria-modal="true">
     <div class="modal-card" id="charModalBody"></div>
   </div>
@@ -126,66 +241,122 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-links">
-        <a href="#top">返回顶部</a>
-        <a href="web/maps.html">提瓦特互动地图</a>
-        <a href="web/character.html">璃月三姝画廊</a>
-        <a href="https://wangyuhanabc.gitee.io/cs2109/" target="_blank" rel="noopener">HUST CS2109</a>
-        <a href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">314 寝室主页</a>
+        <a href="#atlas3d">3D 星海地图</a>
+        <a href="#nations">八大疆域</a>
+        <a href="#factions">各方势力</a>
+        <a href="#chronicle">魔神任务</a>
+        <a href="#roster">全角色图鉴</a>
       </div>
-      <p>提瓦特大陆 · HUST 分校 · 尘世七国风物与角色编年史</p>
+      <p>提瓦特与星海 · 尘世七国全纪元编年史与 3D 交互星图</p>
     </div>
   </footer>
 
+  <script src="assets/js/three.min.js"></script>
   <script src="assets/js/teyvat-data.js"></script>
+  <script src="assets/js/cosmos-3d.js"></script>
   <script src="assets/js/app.js"></script>
   <script>
     (function () {
       const D = window.TEYVAT_DATA;
       const REGION_NAMES = {
-        all: "全部国度",
-        mondstadt: "蒙德",
-        liyue: "璃月",
-        inazuma: "稻妻",
-        sumeru: "须弥",
-        fontaine: "枫丹",
-        natlan: "纳塔",
-        nodkrai: "挪德卡莱",
-        other: "至冬·异界"
+        all: "全部", mondstadt: "蒙德", liyue: "璃月", inazuma: "稻妻",
+        sumeru: "须弥", fontaine: "枫丹", natlan: "纳塔", nodkrai: "挪德卡莱",
+        snezhnaya: "至冬", cosmos: "星海·域外"
       };
-
       const EL_RGB = {
-        anemo: "87, 209, 176",
-        geo: "230, 184, 92",
-        electro: "182, 130, 255",
-        dendro: "125, 217, 87",
-        hydro: "77, 184, 255",
-        pyro: "255, 114, 82",
-        cryo: "140, 224, 255"
+        anemo: "87, 209, 176", geo: "230, 184, 92", electro: "182, 130, 255",
+        dendro: "125, 217, 87", hydro: "77, 184, 255", pyro: "255, 114, 82", cryo: "140, 224, 255"
       };
 
-      // Update Hero metrics
+      const charByName = (name) => D.characters.find((c) => c.n === name);
+      function avatarChip(name) {
+        const c = charByName(name);
+        if (!c) return `<span class="mini-avatar-btn">${name}</span>`;
+        return `<button class="mini-avatar-btn" onclick="openCharacterByName('${c.n}')"><img src="${c.icon}" alt="${c.n}" loading="lazy" /><span>${c.n}</span></button>`;
+      }
+
       document.getElementById("statRegions").textContent = D.regions.length;
-      document.getElementById("statChapters").textContent = D.chapters.length;
+      document.getElementById("statCosmos").textContent = D.cosmos.length;
+      document.getElementById("statFactions").textContent = D.factions.length;
       document.getElementById("statChars").textContent = D.characters.length;
 
-      // ---------- 1. Seven Nations Atlas ----------
-      let activeRegionId = "liyue";
+      // ---------- 1. 3D Cosmic Atlas ----------
+      const atlasPanel = document.getElementById("atlasPanel");
+      const atlasHint = document.getElementById("atlasSelectedHint");
+      const atlasQuickbar = document.getElementById("atlasQuickbar");
+
+      function renderAtlasPanel(kind, item) {
+        atlasHint.textContent = `当前聚焦：${item.name}`;
+        if (kind === "region") {
+          const el = D.elements[item.element];
+          const members = D.characters.filter((c) => c.r === item.id).slice(0, 6);
+          atlasPanel.innerHTML = `
+            <div>
+              <img class="atlas-banner" src="${item.banner}" alt="${item.name}" />
+              <div style="font-size:11.5px;letter-spacing:3px;color:${el.color};margin-bottom:4px;">${item.en} · ${el.name}之国度 · ${item.era}</div>
+              <h3 style="font-family:var(--serif);font-size:28px;color:#fff;margin-bottom:6px;">${item.name} · ${item.ideal}</h3>
+              <p style="font-size:13.5px;color:#cfc9be;line-height:1.8;">${item.desc}</p>
+              <ul class="atlas-facts">
+                <li><strong>执政 / 象征：</strong>${item.archon}</li>
+                <li><strong>代表地标：</strong>${item.subregions.slice(0, 4).join(" · ")}</li>
+              </ul>
+              <div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);">代表角色</div>
+              <div class="mini-avatar-row">${members.map((m) => avatarChip(m.n)).join("")}</div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;">
+              <button class="btn-primary" style="padding:8px 16px;font-size:12.5px;" onclick="jumpToNation('${item.id}')">展开疆域画卷</button>
+              <button class="btn-ghost" style="padding:8px 16px;font-size:12.5px;" onclick="jumpToRegionChars('${item.id}')">查看全部角色</button>
+            </div>
+          `;
+        } else {
+          atlasPanel.innerHTML = `
+            <div>
+              <div style="font-size:11.5px;letter-spacing:3px;color:${item.color};margin-bottom:6px;">${item.en} · ${item.type}</div>
+              <h3 style="font-family:var(--serif);font-size:28px;color:#fff;margin-bottom:10px;">${item.name}</h3>
+              <p style="font-size:14px;color:#dfdad0;line-height:1.85;">${item.desc}</p>
+              <ul class="atlas-facts">
+                ${item.facts.map((f) => `<li>${f}</li>`).join("")}
+              </ul>
+              <div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);">关联角色</div>
+              <div class="mini-avatar-row">${(item.relatedChars || []).map(avatarChip).join("")}</div>
+            </div>
+            <div style="margin-top:18px;">
+              <button class="btn-ghost" style="padding:8px 16px;font-size:12.5px;" onclick="jumpToChapter('chapter5')">阅读星海真相相关主线 →</button>
+            </div>
+          `;
+        }
+      }
+
+      const quickItems = [
+        ...D.cosmos.map((c) => ({ kind: "cosmos", id: c.id, label: c.name.split("（")[0] })),
+        ...D.regions.slice(-3).map((r) => ({ kind: "region", id: r.id, label: r.name })),
+      ];
+      atlasQuickbar.innerHTML = quickItems.map((q, i) =>
+        `<button class="atlas-qbtn ${i === 0 ? "active" : ""}" data-kind="${q.kind}" data-id="${q.id}">${q.label}</button>`
+      ).join("");
+      atlasQuickbar.querySelectorAll(".atlas-qbtn").forEach((btn) => {
+        btn.onclick = () => {
+          atlasQuickbar.querySelectorAll(".atlas-qbtn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          window.focusAtlasTarget?.(btn.dataset.kind, btn.dataset.id);
+        };
+      });
+
+      renderAtlasPanel("cosmos", D.cosmos[0]);
+      window.initCosmicAtlas?.("atlas3dBox", (kind, data) => renderAtlasPanel(kind, data));
+
+      // ---------- 2. Eight Nations Showcase ----------
+      let activeRegionId = "snezhnaya";
       const nationTabs = document.getElementById("nationTabs");
       const nationStage = document.getElementById("nationStage");
 
       function renderNationTabs() {
         nationTabs.innerHTML = D.regions.map((r) => `
           <button class="nation-tab ${r.id === activeRegionId ? "active" : ""}"
-                  style="--tab-rgb:${EL_RGB[r.element]}"
-                  data-id="${r.id}">
-            <span>${D.elements[r.element].name}</span>
-            <span>${r.name}</span>
-          </button>
-        `).join("");
-
-        nationTabs.querySelectorAll(".nation-tab").forEach((btn) => {
-          btn.onclick = () => selectRegion(btn.dataset.id);
-        });
+                  style="--tab-rgb:${EL_RGB[r.element]}" data-id="${r.id}">
+            <span>${D.elements[r.element].name}</span><span>${r.name}</span>
+          </button>`).join("");
+        nationTabs.querySelectorAll(".nation-tab").forEach((b) => { b.onclick = () => selectRegion(b.dataset.id); });
       }
 
       function selectRegion(regionId) {
@@ -193,20 +364,13 @@
         const r = D.regions.find((x) => x.id === regionId) || D.regions[0];
         document.body.setAttribute("data-theme", r.element);
         renderNationTabs();
+        const cnt = D.characters.filter((c) => c.r === r.id).length;
 
-        const scenicHtml = r.scenic.length
-          ? `<div class="scenic-strip">
-              ${r.scenic.map((s, idx) => `<button class="scenic-chip ${idx === 0 ? "active" : ""}" data-img="${s.img}">${s.name}</button>`).join("")}
-             </div>`
-          : "";
-
-        const charCount = D.characters.filter((c) => c.r === r.id).length;
         nationStage.innerHTML = `
-          <div class="nation-visual" id="nationVisual" style="background-image:url('${r.heroImage}')">
+          <div class="nation-visual" style="background-image:url('${r.banner}')">
             <div class="nation-visual-inner">
               <div style="font-size:12px;letter-spacing:3px;color:var(--gold);margin-bottom:4px;">${r.era} · ${D.elements[r.element].name}之国度</div>
-              <div style="font-family:var(--serif);font-size:22px;color:#fff;">${r.name} · ${r.ideal}</div>
-              ${scenicHtml}
+              <div style="font-family:var(--serif);font-size:24px;color:#fff;">${r.name} · ${r.ideal}</div>
             </div>
           </div>
           <div class="nation-info">
@@ -219,30 +383,33 @@
             <p class="nation-desc">${r.desc}</p>
             <div class="nation-meta-line">
               <span>执政 / 象征：<strong>${r.archon}</strong></span>
-              <span>收录角色：<strong>${charCount} 位</strong></span>
+              <span>收录角色：<strong>${cnt} 位</strong></span>
             </div>
-            <div class="subregion-list">
-              ${r.subregions.map((s) => `<span class="subregion-tag">${s}</span>`).join("")}
-            </div>
+            <div class="subregion-list">${r.subregions.map((s) => `<span class="subregion-tag">${s}</span>`).join("")}</div>
             <div class="nation-actions">
               <button class="btn-primary" style="padding:9px 18px;font-size:13px;" onclick="jumpToChapter('${r.chapterId}')">阅读主线章节</button>
-              <button class="btn-ghost" style="padding:9px 18px;font-size:13px;" onclick="jumpToRegionChars('${r.id}')">查看${r.name}角色 (${charCount})</button>
-              <a class="btn-ghost" style="padding:9px 18px;font-size:13px;" href="web/maps.html">互动地图</a>
+              <button class="btn-ghost" style="padding:9px 18px;font-size:13px;" onclick="jumpToRegionChars('${r.id}')">筛选${r.name}角色 (${cnt})</button>
+              <button class="btn-ghost" style="padding:9px 18px;font-size:13px;" onclick="window.focusAtlasTarget?.('region','${r.id}');document.getElementById('atlas3d').scrollIntoView({behavior:'smooth'});">在 3D 星图定位</button>
             </div>
           </div>
         `;
-
-        nationStage.querySelectorAll(".scenic-chip").forEach((chip) => {
-          chip.onclick = () => {
-            nationStage.querySelectorAll(".scenic-chip").forEach((c) => c.classList.remove("active"));
-            chip.classList.add("active");
-            document.getElementById("nationVisual").style.backgroundImage = `url('${chip.dataset.img}')`;
-          };
-        });
       }
 
-      // ---------- 2. Archon Quest Timeline ----------
-      let activeChapterId = "prologue";
+      // ---------- 3. Major Factions ----------
+      document.getElementById("factionGrid").innerHTML = D.factions.map((f) => `
+        <article class="faction-card" style="--f-color:${f.color}">
+          <div class="faction-head">
+            <h3 class="faction-name">${f.name}</h3>
+            <span class="faction-reg">${f.region}</span>
+          </div>
+          <div class="faction-belief">${f.hq} · 「${f.belief}」</div>
+          <p class="faction-desc">${f.desc}</p>
+          <div class="mini-avatar-row">${f.members.slice(0, 6).map(avatarChip).join("")}</div>
+        </article>
+      `).join("");
+
+      // ---------- 4. Archon Quest Timeline ----------
+      let activeChapterId = "chapter7";
       const timelineRail = document.getElementById("timelineRail");
       const storyDossier = document.getElementById("storyDossier");
 
@@ -251,12 +418,8 @@
           <button class="chapter-node ${ch.id === activeChapterId ? "active" : ""}" data-id="${ch.id}">
             <div class="chapter-node-num"><span>${ch.num}</span><span>${ch.version}</span></div>
             <div class="chapter-node-title">${ch.title}</div>
-          </button>
-        `).join("");
-
-        timelineRail.querySelectorAll(".chapter-node").forEach((btn) => {
-          btn.onclick = () => selectChapter(btn.dataset.id);
-        });
+          </button>`).join("");
+        timelineRail.querySelectorAll(".chapter-node").forEach((b) => { b.onclick = () => selectChapter(b.dataset.id); });
       }
 
       function selectChapter(chapterId) {
@@ -264,37 +427,29 @@
         const ch = D.chapters.find((x) => x.id === chapterId) || D.chapters[0];
         document.body.setAttribute("data-theme", ch.element);
         renderTimeline();
-
         storyDossier.innerHTML = `
           <div>
             <div style="font-size:12px;letter-spacing:3px;color:var(--accent);margin-bottom:6px;">${ch.num} · VER ${ch.version}</div>
             <h3 style="font-family:var(--serif);font-size:30px;color:#fff;margin-bottom:6px;">${ch.title}</h3>
-            <ul class="acts-list">
-              ${ch.acts.map((a) => `<li>${a}</li>`).join("")}
-            </ul>
-            <div class="revelation-card">
-              <small>✦ 世界真相与核心伏笔</small>
-              ${ch.revelation}
-            </div>
+            <ul class="acts-list">${ch.acts.map((a) => `<li>${a}</li>`).join("")}</ul>
+            <div class="revelation-card"><small>✦ 世界真相与核心伏笔</small>${ch.revelation}</div>
           </div>
           <div style="display:flex;flex-direction:column;justify-content:space-between;">
             <div>
               <div style="font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:10px;">剧情脉络</div>
               <p class="story-summary">${ch.summary}</p>
-              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);">本章核心登场角色（点击查阅档案）</div>
-              <div class="char-chip-row">
-                ${ch.keyChars.map((name) => `<button class="char-chip" onclick="openCharacterByName('${name}')">${name}</button>`).join("")}
-              </div>
+              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);">核心登场角色</div>
+              <div class="mini-avatar-row" style="margin-top:10px;">${ch.keyChars.map(avatarChip).join("")}</div>
             </div>
             <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;">
-              <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="jumpToNation('${ch.regionId}')">前往对应国度：${REGION_NAMES[ch.regionId]}</button>
+              <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="jumpToNation('${ch.regionId}')">前往国度：${REGION_NAMES[ch.regionId]}</button>
               <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="jumpToRegionChars('${ch.regionId}')">筛选${REGION_NAMES[ch.regionId]}角色</button>
             </div>
           </div>
         `;
       }
 
-      // ---------- 3. Full Playable Character Roster ----------
+      // ---------- 5. Complete Playable Character Roster (127 Avatars) ----------
       let fRegion = "all", fElement = "all", fStar = "all", fQuery = "";
       const regionFilters = document.getElementById("regionFilters");
       const elementFilters = document.getElementById("elementFilters");
@@ -302,14 +457,12 @@
       const rosterCount = document.getElementById("rosterCount");
 
       function renderFilterBars() {
-        const regOrder = ["all", "mondstadt", "liyue", "inazuma", "sumeru", "fontaine", "natlan", "nodkrai", "other"];
+        const regOrder = ["all", "mondstadt", "liyue", "inazuma", "sumeru", "fontaine", "natlan", "nodkrai", "snezhnaya", "cosmos"];
         regionFilters.innerHTML = regOrder.map((rid) => {
           const cnt = rid === "all" ? D.characters.length : D.characters.filter((c) => c.r === rid).length;
           return `<button class="f-btn ${fRegion === rid ? "active" : ""}" data-r="${rid}">${REGION_NAMES[rid]} (${cnt})</button>`;
         }).join("");
-        regionFilters.querySelectorAll(".f-btn").forEach((b) => {
-          b.onclick = () => { fRegion = b.dataset.r; renderFilterBars(); renderRoster(); };
-        });
+        regionFilters.querySelectorAll(".f-btn").forEach((b) => { b.onclick = () => { fRegion = b.dataset.r; renderFilterBars(); renderRoster(); }; });
 
         const elOrder = ["all", "anemo", "geo", "electro", "dendro", "hydro", "pyro", "cryo"];
         elementFilters.innerHTML = elOrder.map((eid) => {
@@ -317,9 +470,7 @@
           const dot = eid === "all" ? "" : `<span style="width:8px;height:8px;border-radius:50%;background:${D.elements[eid].color};display:inline-block;"></span>`;
           return `<button class="f-btn ${fElement === eid ? "active" : ""}" data-e="${eid}">${dot}${label}</button>`;
         }).join("");
-        elementFilters.querySelectorAll(".f-btn").forEach((b) => {
-          b.onclick = () => { fElement = b.dataset.e; renderFilterBars(); renderRoster(); };
-        });
+        elementFilters.querySelectorAll(".f-btn").forEach((b) => { b.onclick = () => { fElement = b.dataset.e; renderFilterBars(); renderRoster(); }; });
       }
 
       document.getElementById("starFilters").querySelectorAll(".f-btn").forEach((b) => {
@@ -330,7 +481,6 @@
           renderRoster();
         };
       });
-
       document.getElementById("charSearch").addEventListener("input", (e) => {
         fQuery = e.target.value.trim().toLowerCase();
         renderRoster();
@@ -344,129 +494,77 @@
           if (fQuery && !(c.n.toLowerCase().includes(fQuery) || c.t.toLowerCase().includes(fQuery) || c.w.toLowerCase().includes(fQuery))) return false;
           return true;
         });
-
         rosterCount.textContent = `当前显示 ${list.length} / ${D.characters.length} 位`;
-
-        if (!list.length) {
-          rosterGrid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:48px;color:var(--ink-dim);">未找到符合条件的角色</div>`;
-          return;
-        }
 
         rosterGrid.innerHTML = list.map((c) => {
           const el = D.elements[c.e];
-          const artHtml = c.img
-            ? `<div class="c-card-art has-img">
-                 <img src="${c.img}" alt="${c.n}" loading="lazy" />
-                 <span class="c-card-el-badge">${el.name}</span>
-                 <span class="c-card-ver">Ver ${c.v}</span>
-               </div>`
-            : `<div class="c-card-art">
-                 <span class="c-card-el-badge">${el.name} · ${c.w}</span>
-                 <span class="c-card-ver">Ver ${c.v}</span>
-                 <div style="margin-top:26px;font-size:12px;color:var(--ink-dim);">${REGION_NAMES[c.r]}</div>
-                 <div class="c-card-monogram">${c.n[0]}</div>
-               </div>`;
-
           return `
             <article class="c-card star-${c.s}" style="--el-color:${el.color};--el-bg:${el.bg};" onclick="openCharacterByName('${c.n}')">
-              ${artHtml}
+              <div class="c-card-art has-img" style="height:175px;background:radial-gradient(circle at 50% 40%, ${el.bg}, #0c0e14 85%);">
+                <img src="${c.icon}" alt="${c.n}" loading="lazy" style="object-fit:contain;padding-top:10px;" />
+                <span class="c-card-el-badge">${el.name}</span>
+                <span class="c-card-ver">${c.v}</span>
+              </div>
               <div class="c-card-body">
                 <div class="c-card-top">
                   <div class="c-card-name">${c.n}</div>
                   <div class="c-card-stars ${c.s === 4 ? "s4" : ""}">${"★".repeat(c.s)}</div>
                 </div>
                 <div class="c-card-title">${c.t}</div>
-                <div class="c-card-meta">
-                  <span>${REGION_NAMES[c.r]}</span>
-                  <span>${c.page ? "专属图文页 →" : c.w}</span>
-                </div>
+                <div class="c-card-meta"><span>${REGION_NAMES[c.r]}</span><span>${c.w}</span></div>
               </div>
-            </article>
-          `;
+            </article>`;
         }).join("");
       }
 
-      // ---------- 4. Character Detail Modal & Cross-Links ----------
+      // ---------- 6. Character Modal ----------
       const modal = document.getElementById("charModal");
       const modalBody = document.getElementById("charModalBody");
-
       window.openCharacterByName = function (name) {
-        const c = D.characters.find((x) => x.n === name);
+        const c = charByName(name);
         if (!c) return;
         const el = D.elements[c.e];
         const relatedChapters = D.chapters.filter((ch) => ch.keyChars.includes(c.n));
-        const regionObj = D.regions.find((r) => r.id === c.r);
+        const relatedFactions = D.factions.filter((f) => f.members.includes(c.n));
 
         modalBody.innerHTML = `
           <button class="modal-close" onclick="closeCharModal()" aria-label="关闭">×</button>
           <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-bottom:18px;">
-            ${c.img ? `<img src="${c.img}" alt="${c.n}" style="width:96px;height:126px;object-fit:cover;object-position:center 16%;border-radius:6px;border:1px solid ${el.color};" />` : ""}
+            <img src="${c.icon}" alt="${c.n}" style="width:110px;height:110px;object-fit:cover;border-radius:12px;background:${el.bg};border:1px solid ${el.color};" />
             <div>
               <span class="element-pill" style="color:${el.color};margin-bottom:8px;">${el.name}元素 · ${"★".repeat(c.s)}</span>
               <h3 style="font-family:var(--serif);font-size:32px;color:#fff;line-height:1.15;">${c.n}</h3>
               <div style="font-size:14px;color:var(--gold);margin-top:4px;">${c.t}</div>
             </div>
           </div>
-
-          <div class="meta-grid" style="margin:14px 0 18px;">
-            <div class="meta-item"><span>所属国度</span><strong>${REGION_NAMES[c.r]}</strong></div>
-            <div class="meta-item"><span>使用武器</span><strong>${c.w}</strong></div>
-            <div class="meta-item"><span>实装版本</span><strong>Ver ${c.v}</strong></div>
+          <div class="meta-grid">
+            <div class="meta-item"><span>所属界域</span><strong>${REGION_NAMES[c.r]}</strong></div>
+            <div class="meta-item"><span>武器类型</span><strong>${c.w}</strong></div>
+            <div class="meta-item"><span>实装时间</span><strong>${c.v}</strong></div>
             <div class="meta-item"><span>元素属性</span><strong style="color:${el.color}">${el.name} (${el.en})</strong></div>
           </div>
-
           <p style="font-size:15px;color:#e2ddd3;line-height:1.85;margin-bottom:18px;">${c.bio}</p>
-
-          ${relatedChapters.length ? `
-            <div style="margin-bottom:18px;">
-              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:8px;">关联魔神任务主线</div>
-              <div class="char-chip-row">
-                ${relatedChapters.map((ch) => `<button class="char-chip" onclick="closeCharModal();jumpToChapter('${ch.id}')">${ch.num} · ${ch.title}</button>`).join("")}
-              </div>
-            </div>` : ""}
-
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
-            ${c.page ? `<a class="btn-primary" style="padding:9px 20px;font-size:13px;" href="${c.page}">进入${c.n}专属高清设定页 →</a>` : ""}
-            ${regionObj ? `<button class="btn-ghost" style="padding:9px 18px;font-size:13px;" onclick="closeCharModal();jumpToNation('${regionObj.id}')">查看${regionObj.name}风物</button>` : ""}
-          </div>
+          ${relatedFactions.length ? `<div style="margin-bottom:14px;"><div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-bottom:6px;">所属势力</div><div class="char-chip-row">${relatedFactions.map((f) => `<span class="char-chip">${f.name}</span>`).join("")}</div></div>` : ""}
+          ${relatedChapters.length ? `<div><div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-bottom:6px;">关联主线章节</div><div class="char-chip-row">${relatedChapters.map((ch) => `<button class="char-chip" onclick="closeCharModal();jumpToChapter('${ch.id}')">${ch.num} · ${ch.title}</button>`).join("")}</div></div>` : ""}
         `;
         modal.classList.add("open");
         document.body.style.overflow = "hidden";
       };
-
-      window.closeCharModal = function () {
-        modal.classList.remove("open");
-        document.body.style.overflow = "";
-      };
-
+      window.closeCharModal = () => { modal.classList.remove("open"); document.body.style.overflow = ""; };
       modal.addEventListener("click", (e) => { if (e.target === modal) closeCharModal(); });
       document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeCharModal(); });
 
-      // Cross-section Navigation Helpers
-      window.jumpToNation = function (rid) {
-        selectRegion(rid);
-        document.getElementById("nations").scrollIntoView({ behavior: "smooth" });
-      };
-
-      window.jumpToChapter = function (cid) {
-        selectChapter(cid);
-        document.getElementById("chronicle").scrollIntoView({ behavior: "smooth" });
-      };
-
-      window.jumpToRegionChars = function (rid) {
-        fRegion = rid;
-        fElement = "all";
-        fStar = "all";
-        fQuery = "";
+      window.jumpToNation = (rid) => { selectRegion(rid); document.getElementById("nations").scrollIntoView({ behavior: "smooth" }); };
+      window.jumpToChapter = (cid) => { selectChapter(cid); document.getElementById("chronicle").scrollIntoView({ behavior: "smooth" }); };
+      window.jumpToRegionChars = (rid) => {
+        fRegion = rid; fElement = "all"; fStar = "all"; fQuery = "";
         document.getElementById("charSearch").value = "";
-        renderFilterBars();
-        renderRoster();
+        renderFilterBars(); renderRoster();
         document.getElementById("roster").scrollIntoView({ behavior: "smooth" });
       };
 
-      // Boot
-      selectRegion("liyue");
-      selectChapter("prologue");
+      selectRegion("snezhnaya");
+      selectChapter("chapter7");
       renderFilterBars();
       renderRoster();
     })();
