@@ -654,6 +654,20 @@ window.TEYVAT_DATA = {
         "凯亚",
         "安柏",
         "丽莎"
+      ],
+      "actDetails": [
+        {
+          "title": "第一幕 · 捕风的异乡人",
+          "text": "双子旅人在异世界苏醒后被迫分离，与应急伙伴派蒙结伴踏入蒙德。在森林中偶遇温迪安抚风魔龙特瓦林，随侦察骑士安柏进入自由之都，并在风暴来袭时升空驱散风龙，结识西风骑士团代理团长琴、凯亚与丽莎，共同清理被深渊力量侵染的四风守护庙宇。"
+        },
+        {
+          "title": "第二幕 · 为了没有眼泪的明天",
+          "text": "在蒙德大教堂借出「天空之琴」却遭愚人众先一步窃取，旅行者在晨曦酒庄庄主迪卢克与吟游诗人温迪协助下潜入愚人众据点夺回圣琴。在摘星崖奏响乐曲召唤特瓦林时，深渊法师暗中煽动仇恨，温迪的风神身份正式揭晓。"
+        },
+        {
+          "title": "第三幕 · 巨龙与自由之歌",
+          "text": "一行人突破风龙废墟的狂风屏障，深入高塔与特瓦林展开激战并击碎背上毒血凝块，帮助昔日东风之龙重获自由。返回蒙德城后，愚人众执行官第八席「女士」在大教堂门前伏击温迪，强行夺走风神之心，至冬的宏大布局首次浮出水面。"
+        }
       ]
     },
     {
@@ -680,6 +694,24 @@ window.TEYVAT_DATA = {
         "甘雨",
         "烟绯",
         "云堇"
+      ],
+      "actDetails": [
+        {
+          "title": "第一幕 · 浮世浮生千岩间",
+          "text": "旅行者赶赴璃月一年一度的请仙典仪，却亲眼目睹岩王帝君之蜕自天际坠落、「遇刺」身亡。蒙受嫌疑的旅行者在愚人众执行官「公子」达达利亚接应下逃离千岩军，持百无禁忌箓前往绝云间寻访削月筑阳真君、理水叠山真君与留云借风真君，卷入仙人与七星的微妙对峙。"
+        },
+        {
+          "title": "第二幕 · 辞行久远之躯",
+          "text": "为筹备庄严的送仙典仪，旅行者与神秘博学的往生堂客卿钟离同行，走访璃月港收集夜泊石、霓裳花、琉璃百合与椰羊等传统祭品，在琐碎风物中见证了璃月三千七百年的契约史诗与帝君对凡人生活的深情。"
+        },
+        {
+          "title": "第三幕 · 迫近的客星",
+          "text": "「公子」潜入黄金屋试图夺取岩神之心，激战后发现龙蜕中空无一物，遂释放百张百无禁忌箓解封古老的漩涡之魔神奥赛尔。凝光决意舍弃心血凝聚的「群玉阁」作为镇魔重器，刻晴、众仙与千岩军在群玉阁上并肩抗敌，最终成功镇压海兽。事后揭示一切原是钟离与至冬签下的「终结一切契约的契约」——璃月正式告别神治、迈入人治时代。"
+        },
+        {
+          "title": "第四幕 · 我们终将重逢",
+          "text": "旅行者随戴因斯雷布追查深渊教团「命运的织机」计划，在倒悬神像前与阔别已久的血亲重逢。然而血亲已站在深渊教团一侧，留下「当你到达旅途的终点，就会理解我的选择」后转身离去，揭开坎瑞亚覆灭与世界真相的沉重序幕。"
+        }
       ]
     },
     {
@@ -704,6 +736,28 @@ window.TEYVAT_DATA = {
         "枫原万叶",
         "八重神子",
         "珊瑚宫心海"
+      ],
+      "actDetails": [
+        {
+          "title": "序幕 · 振袖秋风问红叶",
+          "text": "在北斗的南十字船队武斗会上，旅行者与浪人武士枫原万叶结识，听闻稻妻锁国令与眼狩令的严酷现实，并获得突破雷暴海域的航路。"
+        },
+        {
+          "title": "第一幕 · 不动鸣神，恒常乐土",
+          "text": "抵达稻妻后在社奉行神里绫华引荐下，旅行者亲眼见证失去神之眼的人们丧失梦想与记忆的惨状，并与宵宫携手营救狱中义士，正式决心站到眼狩令的对立面。"
+        },
+        {
+          "title": "第二幕 · 无念无想，泡影断灭",
+          "text": "为救托马，旅行者在千手百眼神像前与雷电将军正面交锋并被拖入「一心净土」，险些陨落于无想的一刀之下。被托马救出后成为幕府通缉犯，远赴海祇岛加入珊瑚宫心海领导的反抗军。"
+        },
+        {
+          "title": "第三幕 · 千手百眼，天下人间",
+          "text": "揭穿愚人众通过邪眼挑起稻妻内战的阴谋后，旅行者在八重神子特训下直闯天守阁，于御前决斗击败「女士」，目睹将军一刀将其斩灭。随后在一心净土与雷电影决战，以万千民众汇聚的愿望撼动她的执念，彻底终结锁国与眼狩令；而雷神之心则被散兵悄然带走。"
+        },
+        {
+          "title": "第四幕 · 回响渊底的安魂曲",
+          "text": "深入璃月层岩巨渊地底，与戴因斯雷布重逢并揭开骇人真相：无数丘丘人正是五百年前遭「不死诅咒」与磨损折磨的坎瑞亚遗民，他们至死仍会本能地爬向黑暗安息。"
+        }
       ]
     },
     {
@@ -730,6 +784,32 @@ window.TEYVAT_DATA = {
         "流浪者",
         "提纳里",
         "妮露"
+      ],
+      "actDetails": [
+        {
+          "title": "第一幕 · 穿越烟帷与暗林",
+          "text": "踏入须弥雨林，在巡林官提纳里与柯莱照料下初次接触「死域」与世界树香气，随后抵达学者之城须弥城，结识利用虚空终端统御知识的教令院体系。"
+        },
+        {
+          "title": "第二幕 · 千朵玫瑰带来的黎明",
+          "text": "花神诞祭竟陷入上百次时间循环！旅行者与妮露、迪娜泽黛以及神秘少女纳西妲一步步拆解梦境破绽，揭穿教令院大贤者收割全城居民梦境以驱动虚空计算的残酷骗局。"
+        },
+        {
+          "title": "第三幕 · 迷梦与空幻与欺骗",
+          "text": "愚人众执行官「博士」现身操控全城民众，纳西妲被迫舍弃虚空连接。旅行者流亡沙漠结识大风纪官赛诺、艾尔海森与佣兵迪希雅，在赤王陵化解沙漠与雨林的千年误会。"
+        },
+        {
+          "title": "第四幕 · 赤土之王与三朝圣者",
+          "text": "通过阿如村守卫坎蒂丝与赤王遗迹壁画，还原出大慈树王与赤王、花神共抗禁忌知识的悲壮历史——并非背叛，而是牺牲。"
+        },
+        {
+          "title": "第五幕 · 虚空鼓动，劫火高扬",
+          "text": "艾尔海森、赛诺、妮露、迪希雅精密配合劫囚政变，成功解救被囚五百年的小吉祥草王。旅行者在168次梦境轮回中击败伪神「正机之神」。随后纳西妲进入大慈树王最后意识，忍痛含泪将其从世界树彻底抹除，永久根除困扰提瓦特的禁忌知识。博士以「提瓦特的星空是虚假的」情报换走雷、草两枚神之心。"
+        },
+        {
+          "title": "第六幕 · 卡利贝尔",
+          "text": "借助世界树记忆重返五百年前的须弥，见证坎瑞亚父亲克洛塔尔为救化作丘丘人的儿子而创立「深渊教团」的起源，并揭示旅行者作为第四降临者不受世界树篡改的特殊地位。"
+        }
       ]
     },
     {
@@ -756,6 +836,32 @@ window.TEYVAT_DATA = {
         "克洛琳德",
         "莱欧斯利",
         "阿蕾奇诺"
+      ],
+      "actDetails": [
+        {
+          "title": "第一幕 · 白露与黑潮的序诗",
+          "text": "踏入水与歌剧之国枫丹，在欧庇克莱歌剧院亲历天才魔术师林尼的魔术命案审判，初次见识「谕示裁定枢机」与庄严公正的最高审判官那维莱特，并获悉「少女连环失踪案」与原始胎海溶解真相。"
+        },
+        {
+          "title": "第二幕 · 仿若无因飘落的轻雨",
+          "text": "刺玫会会长娜维娅追查父亲卡雷斯蒙冤之谜，旅行者在歌剧院与她携手扳倒幕后真凶瓦谢，彻底洗刷「公子」达达利亚被莫名判刑的谜团前奏，揭露水仙溶解之恐怖。"
+        },
+        {
+          "title": "第三幕 · 向深水中的晨星",
+          "text": "旅行者主动「入狱」潜入水下要塞梅洛彼得堡，结识典狱长公爵莱欧斯利与护士长希格雯，在暗流涌动的禁区中发现隐藏的原始胎海裂口以及公爵秘密建造的末日方舟。"
+        },
+        {
+          "title": "第四幕 · 谕示胎动的终焉之刻",
+          "text": "胎海之水濒临决堤，那维莱特以古龙之力强行压制水幕；仆人阿蕾奇诺现身施压芙宁娜交出神之心，却震惊地发现这位高高在上的水神身上竟然毫无神性气息。"
+        },
+        {
+          "title": "第五幕 · 罪人舞步旋",
+          "text": "白淞镇遭遇海水倒灌惨剧后，全城在欧庇克莱歌剧院对芙宁娜发起最终「审判」。真相震撼世界：真正的神明芙卡洛斯将神格与人格分离，凡人芙宁娜以毫无神力的脆弱之躯独演水神五百年，忍受极致孤独只为欺骗天理；最终芙卡洛斯在处刑剑下摧毁「水神神座」，将完整的古龙大权归还那维莱特，赦免全体枫丹人之罪并击退吞星之鲸。"
+        },
+        {
+          "title": "第六幕 · 睡前故事",
+          "text": "借助「命运的织机」完工前的短暂记忆空间，旅行者再次与血亲相坐长谈，了解卡利贝尔的最后心愿与五大罪人的冰山一角，却在醒来后遗忘了那段珍贵的对话。"
+        }
       ]
     },
     {
@@ -785,6 +891,36 @@ window.TEYVAT_DATA = {
         "基尼奇",
         "伊安珊",
         "丝柯克"
+      ],
+      "actDetails": [
+        {
+          "title": "第一幕 · 荣花与炎日之途",
+          "text": "进入龙与人共生的战争国度纳塔，在归火圣夜巡礼见证卡齐娜的坚毅拼搏与玛拉妮、基尼奇的热情，亲历「还魂诗」在夜神之国复活战死英雄的炽烈传统。"
+        },
+        {
+          "title": "第二幕 · 黑石困于白石之下",
+          "text": "深渊侵蚀骤然加剧导致还魂诗失效，卡齐娜受困夜神之国。火神玛薇卡率众杀入黑暗空间将其救回，并在圣火竞技场与愚人众执行官第一席「队长」卡皮塔诺爆发惊世激战，揭露五百年计划的沉重代价。"
+        },
+        {
+          "title": "第三幕 · 镜与谜烟的彼方",
+          "text": "旅行者深入烟谜主结识大萨满茜特菈莉与青年欧洛伦，发现「队长」并非敌人而是曾为纳塔浴血五百年的坎瑞亚英雄，他与玛薇卡都愿以生命守护这片土地。"
+        },
+        {
+          "title": "第四幕 · 命定将焚的虹光",
+          "text": "深渊发动空前规模的全面总攻，全纳塔六大部族死战不退。玛薇卡燃烧全部火神权柄一击击穿漆黑苍穹——「虚假之天」首次在众人眼前撕裂，露出悬于其外的巨大破碎古月残骸！"
+        },
+        {
+          "title": "间幕 · 万火归一",
+          "text": "战后短暂停歇中，旅行者与各部族战士疗愈创伤，希诺宁为旅行者着手锻造属于外来者的古名「杜麦尼（希望）」。"
+        },
+        {
+          "title": "第五幕 · 炽烈的还魂诗",
+          "text": "旅行者携古名「杜麦尼」与火神玛薇卡深入夜神之国，迎战深渊拟态古龙「古斯托特」。决战后死之执政「若娜瓦」索取生命代价之际，「队长」卡皮塔诺挺身而出，以自身不朽之躯与夜神融合重塑地脉规则，换来纳塔真正的黎明。"
+        },
+        {
+          "title": "第六幕 · 你存在的时空",
+          "text": "围绕时空的错位记忆与丝柯克的现身，揭示了提瓦特之外广阔宇宙「星海」中存在无数文明与星际战争，以及「极恶骑」苏尔特洛奇跨越深渊与星海的真相。"
+        }
       ]
     },
     {
@@ -817,6 +953,44 @@ window.TEYVAT_DATA = {
         "法尔伽",
         "伊涅芙",
         "莉奈娅"
+      ],
+      "actDetails": [
+        {
+          "title": "序曲 · 归途",
+          "text": "挥别燃烧的纳塔，旅行者与机关少女伊涅芙踏上北行航路，驶向直面至冬极寒与深渊裂隙的神秘自治边疆——挪德卡莱。"
+        },
+        {
+          "title": "第一幕 · 雪浪与苍林之舞",
+          "text": "初抵挪德卡莱，在雪浪与苍林之间邂逅「霜月之子」咏月使菈乌玛与长夜执灯人菲林斯，初次目睹古月遗脉「月绽放」与「月感电」等超凡元素反应。"
+        },
+        {
+          "title": "第二幕 · 尘埃与灯火的挽歌",
+          "text": "深渊「狂猎」再度逼近皮拉米达城，执灯人宁死不退的誓约与爱诺的机关工坊合力点燃希望之火。"
+        },
+        {
+          "title": "第三幕 · 不存在的国度",
+          "text": "伴随情报商奈芙尔的暗中线索，逐步拼凑出这片游离于七国体系之外的自治领土与古代「黄金国」天使遗民的隐秘渊源。"
+        },
+        {
+          "title": "第四幕 · 回望湮灭的月光",
+          "text": "深入湮灭月遗迹，直面三相古月（恒月、虹月、霜月）在远古神战中陨落碎裂的悲壮真相。"
+        },
+        {
+          "title": "第五幕 · 终北的夜行诗",
+          "text": "历经重重宿命的炼金龙裔杜林与寒风猎影雅珂达在终北冻原汇聚，魔女会与愚人众的棋局全面白热化。"
+        },
+        {
+          "title": "第六幕 · 晨雾中消融的月色",
+          "text": "月神信仰与至冬野心的冲突达到顶点，多方势力在晨雾笼罩的希汐岛展开宿命摊牌。"
+        },
+        {
+          "title": "第七幕 · 如果在冬夜，一个旅人",
+          "text": "西风骑士团大团长法尔伽率远征军正式登场，愚人众第三席「少女」哥伦比娅于银月之庭彻底揭示自己「归乡空月」的真身。"
+        },
+        {
+          "title": "第八幕 · 真月",
+          "text": "旧月与新月在虚假穹顶之下重铸共鸣，莉奈娅与兹白见证空月之歌收束，通往极北至冬帝国的大门彻底敞开。"
+        }
       ]
     },
     {
@@ -848,6 +1022,40 @@ window.TEYVAT_DATA = {
         "米提亚",
         "尼可",
         "达达利亚"
+      ],
+      "actDetails": [
+        {
+          "title": "第一幕 · 无神怜爱的雪国",
+          "text": "旅行者正式踏入提瓦特最北端的冰封帝国——至冬。严酷风雪与庄严的至冬宫交相辉映，愚人众十一执行官的终极部署与冰之女皇安娜丝塔夏的宏大理想首次完整呈现在世人眼前。"
+        },
+        {
+          "title": "第二幕 · 死魂灵的夜曲",
+          "text": "在科洛列夫茨基剧院的帷幕之后，结识芭蕾舞者奥黛塔与冬宫近臣达妮卡，围绕至冬昔日牺牲者与星辉反应体系展开暗流涌动的调查。"
+        },
+        {
+          "title": "第三幕 · 白夜似梦初醒",
+          "text": "极光与暴风雪交织的北境冻原上，薇斯纳、沃雅妮莎与米提亚等至冬本土战士陆续集结，尘封的冰神过往如白夜残梦般缓缓苏醒。"
+        },
+        {
+          "title": "第四幕 · 往冥府的安魂歌",
+          "text": "集齐七神之心的真相逼近临界点，各方旧友跨越七国驰援至冬，在风雪圣堂为反抗天理的漫长征途奏响安魂挽歌。"
+        },
+        {
+          "title": "第五幕 · 坏灭肇始之时",
+          "text": "木偶桑多涅启动至冬核心自律枢机，星超导与星扩散之力撕开极北苍穹，天理秩序与凡人反抗的全面碰撞骤然打响。"
+        },
+        {
+          "title": "第六幕 · 寄自彼岸的昨日",
+          "text": "魔女会「N」尼可现身指引被遗忘的星界脉络，揭开五百年前初代冰神、坎瑞亚与至冬女皇立下反抗誓约的最终源起。"
+        },
+        {
+          "title": "第七幕 · 致无垢的黎明",
+          "text": "旅行者与冰之女皇安娜丝塔夏并肩立于苍星王廷之巅，汇集尘世七国与星海的微光，直面高天之上冰冷的秩序。"
+        },
+        {
+          "title": "第八幕 · 她所眷爱的世界",
+          "text": "虚假之天的坚冰终告瓦解，极寒并非出于冷酷，而是为了护住「她所眷爱的世界」迎向真正的星海黎明。至冬终章在悲壮与希望中圆满落幕。"
+        }
       ]
     }
   ],
@@ -861,62 +1069,104 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2026.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Danica.png",
-      "bio": "至冬宫宫廷女仆长与冰之女皇近臣，掌控星超导雷霆之力的五星战士。"
+      "bio": "至冬宫的宫廷女仆长，行事严谨、战力强悍。",
+      "constellation": "逆戟鲸座",
+      "native": "至冬宫",
+      "cv_chs": "朱婧",
+      "cv_jp": "原由实",
+      "birthday": "4月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Danica.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Danica.png"
     },
     {
       "n": "安娜丝塔夏",
-      "t": "冰之女皇",
+      "t": "霜冕昭苏",
       "r": "snezhnaya",
       "e": "cryo",
       "w": "弓",
       "s": 5,
       "v": "2026.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Anastasya.png",
-      "bio": "安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅，至冬国统治者、尘世七执政之一的冰之女皇。"
+      "bio": "全至冬的女皇，「愚人众」所效忠的对象，誓要反抗天理的冰之魔神。",
+      "constellation": "复临主尊座",
+      "native": "苍星王廷",
+      "cv_chs": "刘校妤",
+      "cv_jp": "户松遥",
+      "birthday": "12月22日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Anastasya.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Anastasya.png"
     },
     {
       "n": "米提亚",
-      "t": "凛电星师",
+      "t": "列律名虚",
       "r": "snezhnaya",
       "e": "electro",
       "w": "法器",
       "s": 5,
       "v": "2026.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Mitya.png",
-      "bio": "至冬五星雷元素法器角色，驾驭极光与星超导秘法。"
+      "bio": "极富水平的能源专家，独具匠心的「日程逃脱」大师。",
+      "constellation": "纽结座",
+      "native": "至冬皇家能源协会",
+      "cv_chs": "苏尚卿",
+      "cv_jp": "小林裕介",
+      "birthday": "2月8日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mitya.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Mitya.png"
     },
     {
       "n": "瓦列里",
-      "t": "雪原铁骑",
+      "t": "霆骇军垒",
       "r": "snezhnaya",
       "e": "electro",
       "w": "单手剑",
       "s": 4,
       "v": "2026.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Valeriy.png",
-      "bio": "至冬四星雷元素单手剑角色。"
+      "bio": "「特殊任务营」领队，善于保护要员和推进计划的军人。",
+      "constellation": "熊罴座",
+      "native": "愚人众第一近卫掷弹兵团",
+      "cv_chs": "淦子齐",
+      "cv_jp": "古川慎",
+      "birthday": "3月24日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Valeriy.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Valeriy.png"
     },
     {
       "n": "沃雅妮莎",
-      "t": "冰渊清泉",
+      "t": "幽歌萦渊",
       "r": "snezhnaya",
       "e": "hydro",
       "w": "法器",
       "s": 5,
       "v": "2026.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Vodyanitsa.png",
-      "bio": "至冬阵营水元素五星角色，在极北雪国中护持生机。"
+      "bio": "科洛列夫茨基剧团的首席女高音，离群的水妖。",
+      "constellation": "金鳍座",
+      "native": "科洛列夫茨基剧团",
+      "cv_chs": "苏婉",
+      "cv_jp": "伊藤加奈惠",
+      "birthday": "3月29日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vodyanitsa.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Vodyanitsa.png"
     },
     {
       "n": "薇斯纳",
-      "t": "寒岚歌者",
+      "t": "雪宴之锋",
       "r": "snezhnaya",
       "e": "anemo",
       "w": "单手剑",
       "s": 5,
       "v": "2026.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Vesna.png",
-      "bio": "至冬阵营风元素五星角色，擅长引动星扩散风暴。"
+      "bio": "「冬契军」司令官、女皇的锋刃。",
+      "constellation": "花序座",
+      "native": "冬契军",
+      "cv_chs": "龟娘",
+      "cv_jp": "平野绫",
+      "birthday": "2月4日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vesna.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Vesna.png"
     },
     {
       "n": "旅行者",
@@ -927,84 +1177,140 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2026.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_PlayerGirl.png",
-      "bio": "跨越星海而来的双子旅人（空 / 荧），不受世界树篡改，共鸣七元素寻找血亲与真相。"
+      "bio": "从世界之外漂流而来的旅行者，被神带走血亲，自此踏上寻找七神之路。",
+      "constellation": "旅人座",
+      "native": "——",
+      "cv_chs": "宴宁&多多poi",
+      "cv_jp": "悠木碧&古贺葵",
+      "birthday": "",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerGirl.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_PlayerGirl.png"
     },
     {
       "n": "阿罗夏",
-      "t": "北境枪影",
+      "t": "疾掠弋缇",
       "r": "snezhnaya",
       "e": "electro",
       "w": "长柄武器",
       "s": 4,
       "v": "2026.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Alyosha.png",
-      "bio": "至冬四星雷元素长柄武器角色。"
+      "bio": "纵横于至冬雪原的「职业猎手」。其冷静的外表下，似乎隐藏着别样炙热的「理想」。",
+      "constellation": "迅捷犬座",
+      "native": "至冬",
+      "cv_chs": "王辅平",
+      "cv_jp": "佐藤元",
+      "birthday": "2月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alyosha.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Alyosha.png"
     },
     {
       "n": "奥黛塔",
-      "t": "冰帷舞影",
+      "t": "翾风回雪",
       "r": "snezhnaya",
       "e": "cryo",
       "w": "单手剑",
       "s": 5,
       "v": "2026.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Odette.png",
-      "bio": "科洛列夫茨基剧团的芭蕾舞者，至冬星反应体系中举足轻重的冰元素剑士。"
+      "bio": "至冬知名芭蕾舞者，于冰雪中绽放的凛冽之花。",
+      "constellation": "雪鹄座",
+      "native": "科洛列夫茨基剧团",
+      "cv_chs": "潘丹妮",
+      "cv_jp": "上坂堇",
+      "birthday": "2月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Odette.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Odette.png"
     },
     {
       "n": "桑多涅",
-      "t": "木偶",
+      "t": "镜水析谬",
       "r": "snezhnaya",
       "e": "cryo",
       "w": "双手剑",
       "s": 5,
       "v": "2026.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_MarionetteNew.png",
-      "bio": "愚人众执行官第七席，精通高阶自律机关术与至冬星反应体系的核心人物。"
+      "bio": "愚人众执行官第七席，「木偶」。以数理解析事象之人，茶会上永不缺席的优雅淑女。",
+      "constellation": "镜中奇械座",
+      "native": "愚人众",
+      "cv_chs": "洪海天",
+      "cv_jp": "本多真梨子",
+      "birthday": "1月13日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MarionetteNew.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_MarionetteNew.png"
     },
     {
       "n": "洛恩",
-      "t": "朔风戍卫",
+      "t": "恣锐锋镞",
       "r": "mondstadt",
       "e": "cryo",
       "w": "长柄武器",
       "s": 5,
       "v": "2026.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_Lohen.png",
-      "bio": "隶属蒙德远征与北境防线的五星冰元素长柄武器角色。"
+      "bio": "西风骑士团远程小队副队长，行事不拘一格，钟情于非常规战术的骑士。",
+      "constellation": "狡兔座",
+      "native": "西风骑士团",
+      "cv_chs": "林婧南",
+      "cv_jp": "天崎滉平",
+      "birthday": "4月3日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lohen.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Lohen.png"
     },
     {
       "n": "尼可",
-      "t": "魔女·N",
+      "t": "喧寂于心",
       "r": "cosmos",
       "e": "pyro",
       "w": "法器",
       "s": 5,
       "v": "2026.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Nicole.png",
-      "bio": "魔女会神秘成员「尼可·丽丝」，每逢世界命运发生剧烈扭曲时低语引路之人。"
+      "bio": "无言的「魔女」，弃声的「天使」。",
+      "constellation": "金匣座",
+      "native": "魔女会",
+      "cv_chs": "云鹤追",
+      "cv_jp": "丰口惠美",
+      "birthday": "9月29日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nicole.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Nicole.png"
     },
     {
       "n": "布伦妮",
-      "t": "林间微风",
+      "t": "稚梦归心",
       "r": "mondstadt",
       "e": "anemo",
       "w": "法器",
       "s": 4,
       "v": "2026.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Prune.png",
-      "bio": "蒙德四星风元素法器角色。"
+      "bio": "小小的「魔女猎人」。从挪德卡莱跋涉而来，只为了讨伐那位在她口中以大欺小、无恶不作的魔女。",
+      "constellation": "魔塔座",
+      "native": "蒙德城",
+      "cv_chs": "宴宁",
+      "cv_jp": "长月葵",
+      "birthday": "11月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Prune.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Prune.png"
     },
     {
       "n": "莉奈娅",
-      "t": "谶羽归客",
+      "t": "博闻异旅",
       "r": "nodkrai",
       "e": "geo",
       "w": "弓",
       "s": 5,
       "v": "2026.04",
       "icon": "assets/img/avatars/UI_AvatarIcon_Linnea.png",
-      "bio": "于「逢归的谶羽」篇章登场的岩元素五星角色。"
+      "bio": "冒险家协会挪德卡莱分会顾问，博物学家。",
+      "constellation": "启喻鸟座",
+      "native": "冒险家协会",
+      "cv_chs": "周侗",
+      "cv_jp": "白石晴香",
+      "birthday": "5月23日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linnea.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Linnea.png"
     },
     {
       "n": "法尔伽",
@@ -1015,62 +1321,104 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2026.02",
       "icon": "assets/img/avatars/UI_AvatarIcon_Varka.png",
-      "bio": "西风骑士团大团长，率领蒙德远征军北赴挪德卡莱与至冬边疆的传奇豪杰。"
+      "bio": "西风骑士团大团长，守护蒙德的北风骑士。",
+      "constellation": "天狼座",
+      "native": "西风骑士团",
+      "cv_chs": "郝祥海",
+      "cv_jp": "杉田智和",
+      "birthday": "2月17日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Varka.png"
     },
     {
       "n": "兹白",
-      "t": "白驹过隙",
+      "t": "驹隙隐泉",
       "r": "liyue",
       "e": "geo",
       "w": "单手剑",
       "s": 5,
       "v": "2026.02",
       "icon": "assets/img/avatars/UI_AvatarIcon_Zibai.png",
-      "bio": "与璃月古老仙家传说渊源颇深的岩元素五星角色。"
+      "bio": "璃月传说中的白马仙人，其名为兹白，璃月仙话中最神秘的一位。",
+      "constellation": "白驹座",
+      "native": "璃月港",
+      "cv_chs": "Mace",
+      "cv_jp": "福圆美里",
+      "birthday": "5月15日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zibai.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Zibai.png"
     },
     {
       "n": "叶洛亚",
-      "t": "霜夜行者",
+      "t": "魇夜燃芯",
       "r": "nodkrai",
       "e": "geo",
       "w": "长柄武器",
       "s": 4,
       "v": "2026.02",
       "icon": "assets/img/avatars/UI_AvatarIcon_Illuga.png",
-      "bio": "在冬夜边疆守护旅人的年轻执灯人战士。"
+      "bio": "调查分队「魇夜之莺」成员，执灯人最年轻的分队长。",
+      "constellation": "金莺座",
+      "native": "执灯人",
+      "cv_chs": "昱头",
+      "cv_jp": "梅田修一朗",
+      "birthday": "12月23日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Illuga.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Illuga.png"
     },
     {
       "n": "哥伦比娅",
-      "t": "空月少女",
+      "t": "空月归乡",
       "r": "nodkrai",
       "e": "hydro",
       "w": "法器",
       "s": 5,
       "v": "2026.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Columbina.png",
-      "bio": "愚人众执行官第三席「少女」，在挪德卡莱揭示古月真身与银月之庭。"
+      "bio": "于挪德卡莱诞生的「月之少女」，亦是归乡的空月。",
+      "constellation": "御月鸽座",
+      "native": "银月之庭",
+      "cv_chs": "杨梦露",
+      "cv_jp": "Lynn",
+      "birthday": "1月14日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Columbina.png"
     },
     {
       "n": "杜林",
-      "t": "新生之焰",
+      "t": "「不熄灭的火」",
       "r": "mondstadt",
       "e": "pyro",
       "w": "单手剑",
       "s": 5,
       "v": "2025.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Durin.png",
-      "bio": "历经龙脊雪山与童话世界的漫长宿命后获得新生的龙裔少年。"
+      "bio": "在魔女M笔下诞生的龙，最终来到了人类的世界。而他的「故事」，也仍在继续。",
+      "constellation": "赤龙座",
+      "native": "魔女会",
+      "cv_chs": "陶典",
+      "cv_jp": "小林千晃",
+      "birthday": "3月14日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Durin.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Durin.png"
     },
     {
       "n": "雅珂达",
-      "t": "寒风猎影",
+      "t": "系风攘影",
       "r": "nodkrai",
       "e": "anemo",
       "w": "弓",
       "s": 4,
       "v": "2025.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Jahoda.png",
-      "bio": "活跃在挪德卡莱北境的机灵风元素赏金猎人。"
+      "bio": "十分可靠，无所不能（自称）的「秘闻馆」员工。",
+      "constellation": "莓果座",
+      "native": "秘闻馆",
+      "cv_chs": "韩娇娇",
+      "cv_jp": "稻垣好",
+      "birthday": "1月5日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Jahoda.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Jahoda.png"
     },
     {
       "n": "奇偶·男性",
@@ -1081,7 +1429,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2025.10",
       "icon": "assets/img/avatars/UI_AvatarIcon_MannequinBoy.png",
-      "bio": "拥有冰元素力量的单手剑使用者，实装于 2025.10。"
+      "bio": "笔名「欧科塔维亚」的魔女托付给你和派蒙的人偶，善于探索「千星奇域」中封存的奥秘。",
+      "constellation": "——",
+      "native": "——",
+      "cv_chs": "——",
+      "cv_jp": "——",
+      "birthday": "",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MannequinBoy.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_MannequinBoy.png"
     },
     {
       "n": "奇偶·女性",
@@ -1092,62 +1447,104 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2025.10",
       "icon": "assets/img/avatars/UI_AvatarIcon_MannequinGirl.png",
-      "bio": "拥有冰元素力量的单手剑使用者，实装于 2025.10。"
+      "bio": "笔名「欧科塔维亚」的魔女托付给你和派蒙的人偶，善于探索「千星奇域」中封存的奥秘。",
+      "constellation": "——",
+      "native": "——",
+      "cv_chs": "——",
+      "cv_jp": "——",
+      "birthday": "",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MannequinGirl.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_MannequinGirl.png"
     },
     {
       "n": "奈芙尔",
-      "t": "秘闻之影",
+      "t": "湮沙的秘闻",
       "r": "nodkrai",
       "e": "dendro",
       "w": "法器",
       "s": 5,
       "v": "2025.10",
       "icon": "assets/img/avatars/UI_AvatarIcon_Nefer.png",
-      "bio": "游走于挪德卡莱暗面与情报网络的神秘草元素五星角色。"
+      "bio": "神通广大的「秘闻馆」之主。",
+      "constellation": "游棋座",
+      "native": "秘闻馆",
+      "cv_chs": "曾彤",
+      "cv_jp": "水树奈奈",
+      "birthday": "5月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nefer.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Nefer.png"
     },
     {
       "n": "菲林斯",
-      "t": "长夜执灯人",
+      "t": "诡灯陌影",
       "r": "nodkrai",
       "e": "electro",
       "w": "长柄武器",
       "s": 5,
       "v": "2025.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Flins.png",
-      "bio": "基里尔·楚多米罗维奇·菲林斯，在极北永夜手持幽蓝灯火抵御深渊的执灯人。"
+      "bio": "挪德卡莱的「执灯人」，看守着北方小岛上的灯塔与墓地。一位言行举止极富修养的神秘绅士。",
+      "constellation": "夜行灯座",
+      "native": "执灯人",
+      "cv_chs": "马正阳",
+      "cv_jp": "中村悠一",
+      "birthday": "10月31日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Flins.png"
     },
     {
       "n": "菈乌玛",
-      "t": "苍林霜月",
+      "t": "永月的祀歌",
       "r": "nodkrai",
       "e": "dendro",
       "w": "法器",
       "s": 5,
       "v": "2025.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Lauma.png",
-      "bio": "霜月之子的圣女与咏月使，能唤起「月绽放」之力守护古月遗脉。"
+      "bio": "被月光与森林祝福的圣女，一个诞生在「霜月之子」中的希望。",
+      "constellation": "银鹿座",
+      "native": "霜月之子",
+      "cv_chs": "张安琪",
+      "cv_jp": "桑岛法子",
+      "birthday": "3月1日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Lauma.png"
     },
     {
       "n": "爱诺",
-      "t": "机巧童心",
+      "t": "妙械咣咣铛",
       "r": "nodkrai",
       "e": "hydro",
       "w": "双手剑",
       "s": 4,
       "v": "2025.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Aino.png",
-      "bio": "挪德卡莱叮铃哐啷蛋卷工坊的天才小发明家。"
+      "bio": "挪德卡莱的天才机械发明家，喜欢有趣的机械和甜食。",
+      "constellation": "砰砰盒座",
+      "native": "叮铃哐啷蛋卷工坊",
+      "cv_chs": "葛子瑞",
+      "cv_jp": "高森奈津美",
+      "birthday": "9月21日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aino.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Aino.png"
     },
     {
       "n": "伊涅芙",
-      "t": "轰雷掣电",
+      "t": "轰隆雷鸣波",
       "r": "nodkrai",
       "e": "electro",
       "w": "长柄武器",
       "s": 5,
       "v": "2025.07",
       "icon": "assets/img/avatars/UI_AvatarIcon_Ineffa.png",
-      "bio": "揭开挪德卡莱与「月感电」序幕的多功能机关少女。"
+      "bio": "集成了各国机关部件的全能型机器人，胸口处的秘源核心已历经弥久岁月。",
+      "constellation": "香荚兰座",
+      "native": "叮铃哐啷蛋卷工坊",
+      "cv_chs": "美加",
+      "cv_jp": "中岛爱",
+      "birthday": "4月2日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ineffa.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Ineffa.png"
     },
     {
       "n": "丝柯克",
@@ -1158,40 +1555,68 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2025.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_SkirkNew.png",
-      "bio": "来自提瓦特之外遥远星海的异界旅者，师从「极恶骑」苏尔特洛奇，达达利亚的深渊师父。"
+      "bio": "曾现身于深渊裂隙和原始胎海的来访者，教导达达利亚武技的老师。孤身一人的女武者。",
+      "constellation": "磷星座",
+      "native": "寰宇劫灭",
+      "cv_chs": "谢莹",
+      "cv_jp": "能登麻美子",
+      "birthday": "11月5日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_SkirkNew.png"
     },
     {
       "n": "塔利雅",
-      "t": "Dahlia",
+      "t": "颂礼祝祭",
       "r": "mondstadt",
       "e": "hydro",
       "w": "单手剑",
       "s": 4,
       "v": "2025.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_Dahlia.png",
-      "bio": "拥有水元素力量的单手剑使用者，实装于 2025.06。"
+      "bio": "西风教会的助祭，风神在教会的代行人。",
+      "constellation": "礼赞歌座",
+      "native": "西风教会",
+      "cv_chs": "风袖",
+      "cv_jp": "山本和臣",
+      "birthday": "5月25日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dahlia.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Dahlia.png"
     },
     {
       "n": "爱可菲",
-      "t": "Escoffier",
+      "t": "明绚千韵",
       "r": "fontaine",
       "e": "cryo",
       "w": "长柄武器",
       "s": 5,
       "v": "2025.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Escoffier.png",
-      "bio": "拥有冰元素力量的长柄武器使用者，实装于 2025.05。"
+      "bio": "闻名枫丹的前德波大饭店主厨，有着「甜点大校」荣誉的「技术料理」先驱，对烹饪的要求无比严格。",
+      "constellation": "香糕塔座",
+      "native": "枫丹",
+      "cv_chs": "蔡海婷",
+      "cv_jp": "佐藤聪美",
+      "birthday": "6月8日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Escoffier.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Escoffier.png"
     },
     {
       "n": "伊法",
-      "t": "Ifa",
+      "t": "蔚风引灵",
       "r": "natlan",
       "e": "anemo",
       "w": "法器",
       "s": 4,
       "v": "2025.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Ifa.png",
-      "bio": "拥有风元素力量的法器使用者，实装于 2025.05。"
+      "bio": "来自花羽会的兽医，由衷热爱着与人、动物，以及其他生灵为伴的生活。",
+      "constellation": "佩链座",
+      "native": "特拉洛坎",
+      "cv_chs": "吕书君",
+      "cv_jp": "寺岛惇太&小松昌平",
+      "birthday": "3月23日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ifa.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Ifa.png"
     },
     {
       "n": "伊安珊",
@@ -1202,7 +1627,14 @@ window.TEYVAT_DATA = {
       "s": 4,
       "v": "2025.03",
       "icon": "assets/img/avatars/UI_AvatarIcon_Iansan.png",
-      "bio": "沃陆之邦的传奇健身教练与六大古名英雄之一。"
+      "bio": "沃陆之邦健身俱乐部的总教练，闻名纳塔的营养师。",
+      "constellation": "牨龙座",
+      "native": "特特奥坎",
+      "cv_chs": "真理",
+      "cv_jp": "大桥彩香",
+      "birthday": "8月8日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Iansan.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Iansan.png"
     },
     {
       "n": "瓦雷莎",
@@ -1213,29 +1645,50 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2025.03",
       "icon": "assets/img/avatars/UI_AvatarIcon_Varesa.png",
-      "bio": "沃陆之邦的果园守护者与雷霆战士。"
+      "bio": "悠悠哉哉，无比松弛的「沃陆之邦」战士兼果园主，喜欢充满力量的英雄，还有巨量美食！",
+      "constellation": "斗士假面座",
+      "native": "特特奥坎",
+      "cv_chs": "乔苏",
+      "cv_jp": "M・A・O",
+      "birthday": "11月15日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varesa.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Varesa.png"
     },
     {
       "n": "梦见月瑞希",
-      "t": "Yumemizuki Mizuki",
+      "t": "绮梦缱绻",
       "r": "inazuma",
       "e": "anemo",
       "w": "法器",
       "s": 5,
       "v": "2025.02",
       "icon": "assets/img/avatars/UI_AvatarIcon_Mizuki.png",
-      "bio": "拥有风元素力量的法器使用者，实装于 2025.02。"
+      "bio": "「秋沙钱汤」的股东，梦貘一族的心理诊疗师，致力于驱散噩梦，为人们带来安宁的心境。",
+      "constellation": "貘枕座",
+      "native": "稻妻",
+      "cv_chs": "浮梦若薇",
+      "cv_jp": "会泽纱弥",
+      "birthday": "3月16日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mizuki.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Mizuki.png"
     },
     {
       "n": "蓝砚",
-      "t": "Lan Yan",
+      "t": "翦玉编春",
       "r": "liyue",
       "e": "anemo",
       "w": "法器",
       "s": 4,
       "v": "2025.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Lanyan.png",
-      "bio": "拥有风元素力量的法器使用者，实装于 2025.01。"
+      "bio": "沉玉谷来的藤编师，神清骨秀，像山间清泉一般灵动。",
+      "constellation": "玄燕座",
+      "native": "沉玉谷",
+      "cv_chs": "刘十四",
+      "cv_jp": "若山诗音",
+      "birthday": "1月6日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lanyan.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Lanyan.png"
     },
     {
       "n": "玛薇卡",
@@ -1246,7 +1699,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2024.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Mavuika.png",
-      "bio": "纳塔火神「基扬戈兹」，由凡人登神的太阳领袖，率领六大部族点燃还魂诗。"
+      "bio": "纳塔的领袖，继承「基扬戈兹」之古名，誓以圣火为战争国度照亮未来。",
+      "constellation": "不败阳焰座",
+      "native": "维茨特兰",
+      "cv_chs": "李晔",
+      "cv_jp": "小松未可子",
+      "birthday": "8月28日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Mavuika.png"
     },
     {
       "n": "茜特菈莉",
@@ -1257,62 +1717,104 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2024.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Citlali.png",
-      "bio": "烟谜主备受敬畏的「黑曜石奶奶」，沉迷轻小说的傲娇大萨满。"
+      "bio": "烟谜主的大萨满，令所有族人敬畏的黑曜石奶奶。",
+      "constellation": "石心镜座",
+      "native": "米克特兰",
+      "cv_chs": "柳知萧",
+      "cv_jp": "田野麻美",
+      "birthday": "1月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Citlali.png"
     },
     {
       "n": "恰斯卡",
-      "t": "巡空破界",
+      "t": "巡宇翦定",
       "r": "natlan",
       "e": "anemo",
       "w": "弓",
       "s": 5,
       "v": "2024.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Chasca.png",
-      "bio": "花羽会的调停人，驾驭灵枪翱翔长空。"
+      "bio": "特拉洛坎的「调停人」，万千争端的终结者。",
+      "constellation": "神鹫座",
+      "native": "特拉洛坎",
+      "cv_chs": "张若瑜",
+      "cv_jp": "甲斐田裕子",
+      "birthday": "12月10日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chasca.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Chasca.png"
     },
     {
       "n": "欧洛伦",
-      "t": "Ororon",
+      "t": "深黯的谜烟",
       "r": "natlan",
       "e": "electro",
       "w": "弓",
       "s": 4,
       "v": "2024.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Olorun.png",
-      "bio": "拥有雷元素力量的弓使用者，实装于 2024.11。"
+      "bio": "来自烟谜主的年轻人，却与万千生灵一起，生活在原野之中。",
+      "constellation": "夜蝠座",
+      "native": "米克特兰",
+      "cv_chs": "梁达伟",
+      "cv_jp": "近藤隆",
+      "birthday": "10月14日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Olorun.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Olorun.png"
     },
     {
       "n": "希诺宁",
-      "t": "焠火铸魂",
+      "t": "焮火铸魂",
       "r": "natlan",
       "e": "geo",
       "w": "单手剑",
       "s": 5,
       "v": "2024.10",
       "icon": "assets/img/avatars/UI_AvatarIcon_Xilonen.png",
-      "bio": "回声之子的天才锻造师与古名镌刻师。"
+      "bio": "纳茨卡延的铸名师，善于在工作的重担与舒适的生活之间找到平衡点。",
+      "constellation": "豹猫座",
+      "native": "纳茨卡延",
+      "cv_chs": "弭洋",
+      "cv_jp": "菲鲁兹·蓝",
+      "birthday": "3月13日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Xilonen.png"
     },
     {
       "n": "基尼奇",
-      "t": "回火狩猎",
+      "t": "回火之狩",
       "r": "natlan",
       "e": "dendro",
       "w": "双手剑",
       "s": 5,
       "v": "2024.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Kinich.png",
-      "bio": "悬木人的冷静猎龙人，与像素龙阿乔结伴同行。"
+      "bio": "维茨特兰的猎龙人，精于度量代价。",
+      "constellation": "幻瑞兽座",
+      "native": "维茨特兰",
+      "cv_chs": "斑马&弭洋",
+      "cv_jp": "杉山纪彰&竹内顺子",
+      "birthday": "11月11日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Kinich.png"
     },
     {
       "n": "卡齐娜",
-      "t": "Kachina",
+      "t": "斑金矿朴",
       "r": "natlan",
       "e": "geo",
       "w": "长柄武器",
       "s": 4,
       "v": "2024.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Kachina.png",
-      "bio": "拥有岩元素力量的长柄武器使用者，实装于 2024.08。"
+      "bio": "纳茨卡延的年轻战士，受赐古名「乌沙博蒂」。善良执着的少女，在挫折中不断成长。",
+      "constellation": "鼠兔座",
+      "native": "纳茨卡延",
+      "cv_chs": "静宸",
+      "cv_jp": "久保百合花",
+      "birthday": "4月22日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kachina.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Kachina.png"
     },
     {
       "n": "玛拉妮",
@@ -1323,40 +1825,68 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2024.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Mualani.png",
-      "bio": "流泉之众的资深向导，踩着鲨鲨冲浪板畅游纳塔。"
+      "bio": "纳塔远近闻名的向导，水上用品商店的经营者，精通各类水上运动的逐浪客。",
+      "constellation": "浪海豹座",
+      "native": "梅兹特利",
+      "cv_chs": "王晓彤",
+      "cv_jp": "东山奈央",
+      "birthday": "8月3日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mualani.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Mualani.png"
     },
     {
       "n": "艾梅莉埃",
-      "t": "Emilie",
+      "t": "千缕之踪",
       "r": "fontaine",
       "e": "dendro",
       "w": "长柄武器",
       "s": 5,
       "v": "2024.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Emilie.png",
-      "bio": "拥有草元素力量的长柄武器使用者，实装于 2024.08。"
+      "bio": "枫丹香水设计师，将秘密藏于瓶中之人。",
+      "constellation": "香氛瓶座",
+      "native": "枫丹廷",
+      "cv_chs": "木子橙",
+      "cv_jp": "日笠阳子",
+      "birthday": "9月22日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Emilie.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Emilie.png"
     },
     {
       "n": "希格雯",
-      "t": "Sigewinne",
+      "t": "龙女妙变",
       "r": "fontaine",
       "e": "hydro",
       "w": "弓",
       "s": 5,
       "v": "2024.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_Sigewinne.png",
-      "bio": "拥有水元素力量的弓使用者，实装于 2024.06。"
+      "bio": "梅洛彼得堡的美露莘护士长，平等地关爱着海底监牢中的每一名罪人。",
+      "constellation": "海精座",
+      "native": "梅洛彼得堡",
+      "cv_chs": "赵爽",
+      "cv_jp": "木野日菜",
+      "birthday": "3月30日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sigewinne.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Sigewinne.png"
     },
     {
       "n": "赛索斯",
-      "t": "Sethos",
+      "t": "衡明知度",
       "r": "sumeru",
       "e": "electro",
       "w": "弓",
       "s": 4,
       "v": "2024.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_Sethos.png",
-      "bio": "拥有雷元素力量的弓使用者，实装于 2024.06。"
+      "bio": "缄默之殿的继承者。背负着秘密，自沙中而来。",
+      "constellation": "圣名环座",
+      "native": "缄默之殿",
+      "cv_chs": "李兰陵",
+      "cv_jp": "千叶翔也",
+      "birthday": "5月31日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sethos.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Sethos.png"
     },
     {
       "n": "克洛琳德",
@@ -1367,7 +1897,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2024.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_Clorinde.png",
-      "bio": "枫丹不败的决斗代理人，以剑捍卫法庭与公义。"
+      "bio": "不败的决斗代理人。以手中的剑维护着枫丹廷的「公义」。",
+      "constellation": "迅捷剑座",
+      "native": "审判庭",
+      "cv_chs": "赵涵雨",
+      "cv_jp": "石川由依",
+      "birthday": "9月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Clorinde.png"
     },
     {
       "n": "阿蕾奇诺",
@@ -1378,29 +1915,50 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2024.04",
       "icon": "assets/img/avatars/UI_AvatarIcon_Arlecchino.png",
-      "bio": "愚人众执行官第四席「仆人」，壁炉之家「父亲」，身负坎瑞亚赤月血脉。"
+      "bio": "愚人众执行官第四席，「仆人」。沉静冷酷的外交官，「壁炉之家」所有孩子们畏惧又依赖的「父亲」。",
+      "constellation": "净炼火座",
+      "native": "愚人众",
+      "cv_chs": "黄莺",
+      "cv_jp": "森奈奈子",
+      "birthday": "8月22日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Arlecchino.png"
     },
     {
       "n": "千织",
-      "t": "Chiori",
+      "t": "鸣雷的裁锦师",
       "r": "inazuma",
       "e": "geo",
       "w": "单手剑",
       "s": 5,
       "v": "2024.03",
       "icon": "assets/img/avatars/UI_AvatarIcon_Chiori.png",
-      "bio": "拥有岩元素力量的单手剑使用者，实装于 2024.03。"
+      "bio": "「千织屋」的老板。枫丹著名服装设计师。",
+      "constellation": "丝切铗座",
+      "native": "枫丹廷",
+      "cv_chs": "陈阳",
+      "cv_jp": "竹达彩奈",
+      "birthday": "8月17日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chiori.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Chiori.png"
     },
     {
       "n": "嘉明",
-      "t": "Gaming",
+      "t": "骏猊頕首",
       "r": "liyue",
       "e": "pyro",
       "w": "双手剑",
       "s": 4,
       "v": "2024.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Gaming.png",
-      "bio": "拥有火元素力量的双手剑使用者，实装于 2024.01。"
+      "bio": "剑匣镖局的镖师，威水舞兽队的话事人。",
+      "constellation": "醒狮座",
+      "native": "剑匣镖局",
+      "cv_chs": "谢莹",
+      "cv_jp": "小松昌平",
+      "birthday": "12月22日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gaming.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Gaming.png"
     },
     {
       "n": "闲云",
@@ -1411,18 +1969,32 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2024.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Liuyun.png",
-      "bio": "留云借风真君化作人形迁居璃月港，精于机关术的护短师尊。"
+      "bio": "绝云仙众「三眼五显仙人」之一，雅号「留云借风真君」。擅使机关奇术，心向红尘烟火，正以「闲云」之名行走人间。",
+      "constellation": "闲鹤座",
+      "native": "奥藏山",
+      "cv_chs": "秦紫翼",
+      "cv_jp": "中臣真菜",
+      "birthday": "4月11日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liuyun.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Liuyun.png"
     },
     {
       "n": "夏沃蕾",
-      "t": "Chevreuse",
+      "t": "明律决罚",
       "r": "fontaine",
       "e": "pyro",
       "w": "长柄武器",
       "s": 4,
       "v": "2024.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Chevreuse.png",
-      "bio": "拥有火元素力量的长柄武器使用者，实装于 2024.01。"
+      "bio": "时刻恪守着心中「正义」的特巡队队长，手中的铳枪只会指向负罪之人。",
+      "constellation": "剑铳座",
+      "native": "特巡队",
+      "cv_chs": "潘丹妮",
+      "cv_jp": "下地紫野",
+      "birthday": "1月10日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chevreuse.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Chevreuse.png"
     },
     {
       "n": "娜维娅",
@@ -1433,18 +2005,32 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2023.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Navia.png",
-      "bio": "刺玫会现任会长，乐观坚韧的「大小姐」。"
+      "bio": "刺玫会现任会长，一位可爱、尽责的好老板。",
+      "constellation": "野蔷薇座",
+      "native": "刺玫会",
+      "cv_chs": "小敢",
+      "cv_jp": "丰崎爱生",
+      "birthday": "8月16日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Navia.png"
     },
     {
       "n": "夏洛蒂",
-      "t": "Charlotte",
+      "t": "朗镜索真",
       "r": "fontaine",
       "e": "cryo",
       "w": "法器",
       "s": 4,
       "v": "2023.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Charlotte.png",
-      "bio": "拥有冰元素力量的法器使用者，实装于 2023.11。"
+      "bio": "充满活力的蒸汽鸟报记者，每时每刻都在为「真相」而奔走。",
+      "constellation": "真视镜座",
+      "native": "蒸汽鸟报社",
+      "cv_chs": "阮从青",
+      "cv_jp": "和气杏未",
+      "birthday": "4月10日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Charlotte.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Charlotte.png"
     },
     {
       "n": "芙宁娜",
@@ -1455,7 +2041,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2023.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Furina.png",
-      "bio": "以凡人之躯独演水神五百年的伟大演员，以漫长孤独换来枫丹新生。"
+      "bio": "审判舞台上的绝对焦点，直至谢幕的掌声响起。",
+      "constellation": "司颂座",
+      "native": "枫丹廷",
+      "cv_chs": "钱琛",
+      "cv_jp": "水濑祈",
+      "birthday": "10月13日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Furina.png"
     },
     {
       "n": "莱欧斯利",
@@ -1466,7 +2059,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2023.10",
       "icon": "assets/img/avatars/UI_AvatarIcon_Wriothesley.png",
-      "bio": "水下要塞梅洛彼得堡的公爵，暗中建造方舟应对洪水预言。"
+      "bio": "梅洛彼得堡的公爵，隐于漆黑海底的领主。",
+      "constellation": "守狱犬座",
+      "native": "梅洛彼得堡",
+      "cv_chs": "刘北辰",
+      "cv_jp": "小野大辅",
+      "birthday": "11月23日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Wriothesley.png"
     },
     {
       "n": "那维莱特",
@@ -1477,62 +2077,104 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2023.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Neuvillette.png",
-      "bio": "枫丹最高审判官，重掌完整水元素古龙大权的水龙王。"
+      "bio": "枫丹的最高审判官，因其无懈可击的「秉公无私」而闻名。",
+      "constellation": "原海巨灵座",
+      "native": "枫丹廷",
+      "cv_chs": "桑毓泽",
+      "cv_jp": "神谷浩史",
+      "birthday": "12月18日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Neuvillette.png"
     },
     {
       "n": "菲米尼",
-      "t": "Freminet",
+      "t": "潜怀遐梦",
       "r": "fontaine",
       "e": "cryo",
       "w": "双手剑",
       "s": 4,
       "v": "2023.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Freminet.png",
-      "bio": "拥有冰元素力量的双手剑使用者，实装于 2023.09。"
+      "bio": "精于潜水的寡言少年，在如寒冰般拒人千里的外表下，藏有一颗无瑕的纯真之心。",
+      "constellation": "机巧座",
+      "native": "布法蒂公馆",
+      "cv_chs": "锦鲤",
+      "cv_jp": "土岐隼一",
+      "birthday": "9月24日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Freminet.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Freminet.png"
     },
     {
       "n": "琳妮特",
-      "t": "Lynette",
+      "t": "丽影绮行",
       "r": "fontaine",
       "e": "anemo",
       "w": "单手剑",
       "s": 4,
       "v": "2023.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Linette.png",
-      "bio": "拥有风元素力量的单手剑使用者，实装于 2023.08。"
+      "bio": "寡言少语，罕有表情的魔术助手，性情像猫一样难以猜测。",
+      "constellation": "白尾猫座",
+      "native": "布法蒂公馆",
+      "cv_chs": "可可味",
+      "cv_jp": "篠原侑",
+      "birthday": "2月2日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linette.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Linette.png"
     },
     {
       "n": "林尼",
-      "t": "Lyney",
+      "t": "惑光幻戏",
       "r": "fontaine",
       "e": "pyro",
       "w": "弓",
       "s": 5,
       "v": "2023.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Liney.png",
-      "bio": "拥有火元素力量的弓使用者，实装于 2023.08。"
+      "bio": "伶牙俐齿，演技精湛的著名枫丹魔术师，以精妙的手法和言语牵动着观众的心。",
+      "constellation": "黑斑猫座",
+      "native": "布法蒂公馆",
+      "cv_chs": "锦鲤",
+      "cv_jp": "下野纮",
+      "birthday": "2月2日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liney.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Liney.png"
     },
     {
       "n": "绮良良",
-      "t": "Kirara",
+      "t": "檐宇猫游",
       "r": "inazuma",
       "e": "dendro",
       "w": "单手剑",
       "s": 4,
       "v": "2023.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Momoka.png",
-      "bio": "拥有草元素力量的单手剑使用者，实装于 2023.05。"
+      "bio": "稻妻快递公司「狛荷屋」的送货员，一只热爱自己工作、向往人类社会的「猫又」。",
+      "constellation": "箱筥座",
+      "native": "狛荷屋",
+      "cv_chs": "孙艳琦",
+      "cv_jp": "铃代纱弓",
+      "birthday": "1月22日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Momoka.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Momoka.png"
     },
     {
       "n": "卡维",
-      "t": "Kaveh",
+      "t": "天穹之镜",
       "r": "sumeru",
       "e": "dendro",
       "w": "双手剑",
       "s": 4,
       "v": "2023.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Kaveh.png",
-      "bio": "拥有草元素力量的双手剑使用者，实装于 2023.05。"
+      "bio": "须弥著名建筑设计师，对太多事物抱有过度关怀心。美学主义者，为现实所困扰。",
+      "constellation": "天堂鸟座",
+      "native": "独立设计工作室",
+      "cv_chs": "刘三木",
+      "cv_jp": "内田雄马",
+      "birthday": "7月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaveh.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Kaveh.png"
     },
     {
       "n": "白术",
@@ -1543,40 +2185,68 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2023.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Baizhuer.png",
-      "bio": "不卜庐掌柜，与白蛇长生缔结契约，悬壶济世。"
+      "bio": "药庐「不卜庐」的主人，随身悬着名为「长生」的白蛇。精于药石，深于城府。",
+      "constellation": "悬壶座",
+      "native": "不卜庐",
+      "cv_chs": "秦且歌&王晓彤",
+      "cv_jp": "游佐浩二&庄子裕衣",
+      "birthday": "4月25日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Baizhuer.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Baizhuer.png"
     },
     {
       "n": "米卡",
-      "t": "Mika",
+      "t": "晴霜的标绘",
       "r": "mondstadt",
       "e": "cryo",
       "w": "长柄武器",
       "s": 4,
       "v": "2023.03",
       "icon": "assets/img/avatars/UI_AvatarIcon_Mika.png",
-      "bio": "拥有冰元素力量的长柄武器使用者，实装于 2023.03。"
+      "bio": "平凡家庭出身的年轻骑士，在小队中担任「前进测绘员」一职。为人低调，谨小慎微。",
+      "constellation": "林鸽座",
+      "native": "西风骑士团",
+      "cv_chs": "邓宥希",
+      "cv_jp": "三瓶由布子",
+      "birthday": "8月11日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mika.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Mika.png"
     },
     {
       "n": "迪希雅",
-      "t": "Dehya",
+      "t": "炽鬃之狮",
       "r": "sumeru",
       "e": "pyro",
       "w": "双手剑",
       "s": 5,
       "v": "2023.02",
       "icon": "assets/img/avatars/UI_AvatarIcon_Dehya.png",
-      "bio": "拥有火元素力量的双手剑使用者，实装于 2023.02。"
+      "bio": "横行须弥沙漠的佣兵组织「镀金旅团」的成员，勇敢而又强大的战士，在「镀金旅团」内部声名赫赫。",
+      "constellation": "蝎尾鬃狮座",
+      "native": "镀金旅团",
+      "cv_chs": "陈雨",
+      "cv_jp": "福原绫香",
+      "birthday": "4月7日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dehya.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Dehya.png"
     },
     {
       "n": "瑶瑶",
-      "t": "Yaoyao",
+      "t": "仙蕊玲珑",
       "r": "liyue",
       "e": "dendro",
       "w": "长柄武器",
       "s": 4,
       "v": "2023.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Yaoyao.png",
-      "bio": "拥有草元素力量的长柄武器使用者，实装于 2023.01。"
+      "bio": "歌尘浪市真君膝下最年幼的弟子，温柔体贴的「小大人」。",
+      "constellation": "木樨座",
+      "native": "歌尘浪市真君洞天",
+      "cv_chs": "刘颐诺",
+      "cv_jp": "门胁舞以",
+      "birthday": "3月6日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yaoyao.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Yaoyao.png"
     },
     {
       "n": "艾尔海森",
@@ -1587,7 +2257,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2023.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Alhatham.png",
-      "bio": "须弥教令院书记官，策划营救草王行动的幕后智囊。"
+      "bio": "须弥教令院现任书记官，有过人的智慧与才能。生活得自由自在，一般人基本找不到他。",
+      "constellation": "天隼座",
+      "native": "须弥教令院",
+      "cv_chs": "杨超然",
+      "cv_jp": "梅原裕一郎",
+      "birthday": "2月11日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Alhatham.png"
     },
     {
       "n": "流浪者",
@@ -1598,29 +2275,50 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2022.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Wanderer.png",
-      "bio": "曾为愚人众执行官「散兵」，在世界树重塑命运后开启崭新人生。"
+      "bio": "身份成谜的流浪人士。衣着打扮像是修验者，言行却并不是修验者应有的模样。",
+      "constellation": "浪客座",
+      "native": "无",
+      "cv_chs": "鹿喑",
+      "cv_jp": "柿原彻也",
+      "birthday": "1月3日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Wanderer.png"
     },
     {
       "n": "珐露珊",
-      "t": "Faruzan",
+      "t": "机逐封秘",
       "r": "sumeru",
       "e": "anemo",
       "w": "弓",
       "s": 4,
       "v": "2022.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Faruzan.png",
-      "bio": "拥有风元素力量的弓使用者，实装于 2022.12。"
+      "bio": "来自「一百年前」的学者，喜欢以前辈自居，对各类古老文字与古典机关都颇有研究。",
+      "constellation": "蔓藤花饰座",
+      "native": "室罗婆耽学院",
+      "cv_chs": "阎萌萌",
+      "cv_jp": "堀江由衣",
+      "birthday": "8月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Faruzan.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Faruzan.png"
     },
     {
       "n": "莱依拉",
-      "t": "Layla",
+      "t": "绮思晚星",
       "r": "sumeru",
       "e": "cryo",
       "w": "单手剑",
       "s": 4,
       "v": "2022.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Layla.png",
-      "bio": "拥有冰元素力量的单手剑使用者，实装于 2022.11。"
+      "bio": "专攻理论星相学的梨多梵谛学院学生。时常梦游，长期缺觉，饱受睡眠问题困扰。",
+      "constellation": "夜莺座",
+      "native": "梨多梵谛学院",
+      "cv_chs": "侯小菲",
+      "cv_jp": "富田美忧",
+      "birthday": "12月19日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Layla.png"
     },
     {
       "n": "纳西妲",
@@ -1631,95 +2329,158 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2022.10",
       "icon": "assets/img/avatars/UI_AvatarIcon_Nahida.png",
-      "bio": "小吉祥草王布耶尔，以清澈智慧净化世界树禁忌知识。"
+      "bio": "深居净善宫的笼中之鸟，只能在梦中将世界尽收眼底。",
+      "constellation": "智慧主座",
+      "native": "须弥城",
+      "cv_chs": "花玲",
+      "cv_jp": "田村由加莉",
+      "birthday": "10月27日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Nahida.png"
     },
     {
       "n": "妮露",
-      "t": "Nilou",
+      "t": "莲光落舞筵",
       "r": "sumeru",
       "e": "hydro",
       "w": "单手剑",
       "s": 5,
       "v": "2022.10",
       "icon": "assets/img/avatars/UI_AvatarIcon_Nilou.png",
-      "bio": "拥有水元素力量的单手剑使用者，实装于 2022.10。"
+      "bio": "祖拜尔剧场的知名舞者，舞姿灵动优美，为人纯真亲善。",
+      "constellation": "睡莲座",
+      "native": "祖拜尔剧场",
+      "cv_chs": "紫苏九月",
+      "cv_jp": "金元寿子",
+      "birthday": "12月3日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Nilou.png"
     },
     {
       "n": "赛诺",
-      "t": "缄秘的裁执法",
+      "t": "缄秘的裁遣",
       "r": "sumeru",
       "e": "electro",
       "w": "长柄武器",
       "s": 5,
       "v": "2022.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Cyno.png",
-      "bio": "须弥教令院大风纪官，执法冷酷如雷却热爱七圣召唤。"
+      "bio": "教令院内负责监管学者们的「大风纪官」。工作时比刹诃伐罗学院制作的「大风机关」更有效率。",
+      "constellation": "金狼座",
+      "native": "缄默之殿",
+      "cv_chs": "李轻扬",
+      "cv_jp": "入野自由",
+      "birthday": "6月23日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Cyno.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Cyno.png"
     },
     {
       "n": "坎蒂丝",
-      "t": "Candace",
+      "t": "浮金的誓愿",
       "r": "sumeru",
       "e": "hydro",
       "w": "长柄武器",
       "s": 4,
       "v": "2022.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Candace.png",
-      "bio": "拥有水元素力量的长柄武器使用者，实装于 2022.09。"
+      "bio": "有着琥珀色左眼的赤王后裔，阿如村的守护者。",
+      "constellation": "箭盾座",
+      "native": "阿如村",
+      "cv_chs": "张琦",
+      "cv_jp": "柚木凉香",
+      "birthday": "5月3日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Candace.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Candace.png"
     },
     {
       "n": "多莉",
-      "t": "Dori",
+      "t": "梦园藏金",
       "r": "sumeru",
       "e": "electro",
       "w": "双手剑",
       "s": 4,
       "v": "2022.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Dori.png",
-      "bio": "拥有雷元素力量的双手剑使用者，实装于 2022.09。"
+      "bio": "神出鬼没的旅行百货商人，最喜欢亮闪闪的摩拉。",
+      "constellation": "神灯座",
+      "native": "艾尔卡萨扎莱宫",
+      "cv_chs": "王晓彤",
+      "cv_jp": "金田朋子",
+      "birthday": "12月21日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dori.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Dori.png"
     },
     {
       "n": "柯莱",
-      "t": "Collei",
+      "t": "萃念初蘖",
       "r": "sumeru",
       "e": "dendro",
       "w": "弓",
       "s": 4,
       "v": "2022.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Collei.png",
-      "bio": "拥有草元素力量的弓使用者，实装于 2022.08。"
+      "bio": "活跃于道成林的见习巡林员，热情的言行背后是一颗依旧稍显内向的心。",
+      "constellation": "薮猫座",
+      "native": "化城郭",
+      "cv_chs": "秦文静",
+      "cv_jp": "前川凉子",
+      "birthday": "5月8日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Collei.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Collei.png"
     },
     {
       "n": "提纳里",
-      "t": "Tighnari",
+      "t": "浅蔚轻行",
       "r": "sumeru",
       "e": "dendro",
       "w": "弓",
       "s": 5,
       "v": "2022.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Tighnari.png",
-      "bio": "拥有草元素力量的弓使用者，实装于 2022.08。"
+      "bio": "精通植物学的少年学者，现于道成林任巡林官一职。直率热忱，擅长教导脑瓜糊涂的人。",
+      "constellation": "郭狐座",
+      "native": "化城郭",
+      "cv_chs": "莫然",
+      "cv_jp": "小林沙苗",
+      "birthday": "12月29日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tighnari.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Tighnari.png"
     },
     {
       "n": "鹿野院平藏",
-      "t": "Shikanoin Heizou",
+      "t": "心朝乂安",
       "r": "inazuma",
       "e": "anemo",
       "w": "法器",
       "s": 4,
       "v": "2022.07",
       "icon": "assets/img/avatars/UI_AvatarIcon_Heizo.png",
-      "bio": "拥有风元素力量的法器使用者，实装于 2022.07。"
+      "bio": "天领奉行的天才少年侦探，直觉敏锐，心思玲珑。",
+      "constellation": "幼鹿座",
+      "native": "天领奉行",
+      "cv_chs": "林景",
+      "cv_jp": "井口祐一",
+      "birthday": "7月24日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Heizo.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Heizo.png"
     },
     {
       "n": "久岐忍",
-      "t": "Kuki Shinobu",
+      "t": "烦恼刈除",
       "r": "inazuma",
       "e": "electro",
       "w": "单手剑",
       "s": 4,
       "v": "2022.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_Shinobu.png",
-      "bio": "拥有雷元素力量的单手剑使用者，实装于 2022.06。"
+      "bio": "干练可靠的「荒泷派」的副手——特别注明：干练可靠形容的不是「荒泷派」而是副手。",
+      "constellation": "烦恼刈座",
+      "native": "荒泷派",
+      "cv_chs": "杨凝",
+      "cv_jp": "水桥香织",
+      "birthday": "7月27日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shinobu.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Shinobu.png"
     },
     {
       "n": "夜兰",
@@ -1730,18 +2491,32 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2022.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Yelan.png",
-      "bio": "隶属总务司的神秘情报官，以精密布局洞察璃月暗流。"
+      "bio": "自称供职于总务司的神秘人士，却又是总务司名录里的「不存在之人」。",
+      "constellation": "幽客座",
+      "native": "岩上茶室",
+      "cv_chs": "徐慧",
+      "cv_jp": "远藤绫",
+      "birthday": "4月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Yelan.png"
     },
     {
       "n": "神里绫人",
-      "t": "Kamisato Ayato",
+      "t": "磐祭叶守",
       "r": "inazuma",
       "e": "hydro",
       "w": "单手剑",
       "s": 5,
       "v": "2022.03",
       "icon": "assets/img/avatars/UI_AvatarIcon_Ayato.png",
-      "bio": "拥有水元素力量的单手剑使用者，实装于 2022.03。"
+      "bio": "社奉行神里家年轻有为的现任家主，为人温雅有礼，处事颇有手段。",
+      "constellation": "神守柏座",
+      "native": "社奉行",
+      "cv_chs": "赵路",
+      "cv_jp": "石田彰",
+      "birthday": "3月26日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayato.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Ayato.png"
     },
     {
       "n": "八重神子",
@@ -1752,7 +2527,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2022.02",
       "icon": "assets/img/avatars/UI_AvatarIcon_Yae.png",
-      "bio": "鸣神大社宫司兼八重堂总编，狡黠优雅的狐仙。"
+      "bio": "鸣神大社的宫司大人，兼任「八重堂」总编。艳丽动人的外表下藏着令人意想不到的聪慧与狡黠。",
+      "constellation": "仙狐座",
+      "native": "鸣神大社",
+      "cv_chs": "杜冥鸦",
+      "cv_jp": "佐仓绫音",
+      "birthday": "6月27日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Yae.png"
     },
     {
       "n": "申鹤",
@@ -1763,7 +2545,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2022.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Shenhe.png",
-      "bio": "留云借风真君弟子，身系红绳压制煞气，在重建群玉阁一战冻结巨浪。"
+      "bio": "气质出尘的仙家子弟。隐修在璃月群山之间，个性也如仙人般淡漠疏离。",
+      "constellation": "愁疏座",
+      "native": "留云借风真君洞天",
+      "cv_chs": "秦紫翼",
+      "cv_jp": "川澄绫子",
+      "birthday": "3月10日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shenhe.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Shenhe.png"
     },
     {
       "n": "云堇",
@@ -1774,40 +2563,68 @@ window.TEYVAT_DATA = {
       "s": 4,
       "v": "2022.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Yunjin.png",
-      "bio": "云翰社当家、璃月戏曲名角，以一曲《神女劈观》惊艳四座。"
+      "bio": "集剧作与演唱能力于一身的璃月戏曲名角。风格自成一派，雅致柔美，恰如其人。",
+      "constellation": "虹章座",
+      "native": "云翰社",
+      "cv_chs": "贺文潇&杨扬",
+      "cv_jp": "小岩井小鸟&杨扬",
+      "birthday": "5月21日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yunjin.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Yunjin.png"
     },
     {
       "n": "五郎",
-      "t": "Gorou",
+      "t": "戎犬锵锵",
       "r": "inazuma",
       "e": "geo",
       "w": "弓",
       "s": 4,
       "v": "2021.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Gorou.png",
-      "bio": "拥有岩元素力量的弓使用者，实装于 2021.12。"
+      "bio": "海祇岛军的大将，深受部下信赖。",
+      "constellation": "柴犬座",
+      "native": "海祇岛",
+      "cv_chs": "杨昕燃",
+      "cv_jp": "畠中祐",
+      "birthday": "5月18日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gorou.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Gorou.png"
     },
     {
       "n": "荒泷一斗",
-      "t": "Arataki Itto",
+      "t": "花坂豪快",
       "r": "inazuma",
       "e": "geo",
       "w": "双手剑",
       "s": 5,
       "v": "2021.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Itto.png",
-      "bio": "拥有岩元素力量的双手剑使用者，实装于 2021.12。"
+      "bio": "活跃在稻妻城花见坂的「荒泷派」初代目头领。什么，从没听说过荒泷派？你是想找茬吗？",
+      "constellation": "天牛座",
+      "native": "荒泷派",
+      "cv_chs": "刘照坤",
+      "cv_jp": "西川贵教",
+      "birthday": "6月1日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Itto.png"
     },
     {
       "n": "托马",
-      "t": "Thoma",
+      "t": "渡来介者",
       "r": "inazuma",
       "e": "pyro",
       "w": "长柄武器",
       "s": 4,
       "v": "2021.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Tohma.png",
-      "bio": "拥有火元素力量的长柄武器使用者，实装于 2021.11。"
+      "bio": "神里家的家政官，活跃在稻妻的「地头蛇」。",
+      "constellation": "赤楯座",
+      "native": "社奉行",
+      "cv_chs": "张沛",
+      "cv_jp": "森田成一",
+      "birthday": "1月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tohma.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Tohma.png"
     },
     {
       "n": "珊瑚宫心海",
@@ -1818,7 +2635,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Kokomi.png",
-      "bio": "海祇岛现人神巫女，饱读兵书的年轻军师。"
+      "bio": "海祇岛的「现人神巫女」，统管海祇岛各项事宜的少女。",
+      "constellation": "眠龙座",
+      "native": "海祇岛",
+      "cv_chs": "龟娘",
+      "cv_jp": "三森铃子",
+      "birthday": "2月22日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kokomi.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Kokomi.png"
     },
     {
       "n": "雷电将军",
@@ -1829,51 +2653,86 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Shougun.png",
-      "bio": "稻妻幕府的最高主宰，追求永恒的雷之神巴尔泽布（雷电影）及其人偶将军。"
+      "bio": "其身为御建鸣神主尊大御所大人，许稻妻人民以亘古不变之「永恒」。",
+      "constellation": "天下人座",
+      "native": "稻妻城",
+      "cv_chs": "菊花花",
+      "cv_jp": "泽城美雪",
+      "birthday": "6月26日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Shougun.png"
     },
     {
       "n": "九条裟罗",
-      "t": "Kujou Sara",
+      "t": "黑羽鸣镝",
       "r": "inazuma",
       "e": "electro",
       "w": "弓",
       "s": 4,
       "v": "2021.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Sara.png",
-      "bio": "拥有雷元素力量的弓使用者，实装于 2021.08。"
+      "bio": "「天领奉行」的大将，杀伐果断，骁勇善战。",
+      "constellation": "羽团扇座",
+      "native": "天领奉行",
+      "cv_chs": "杨梦露",
+      "cv_jp": "濑户麻沙美",
+      "birthday": "7月14日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sara.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Sara.png"
     },
     {
       "n": "埃洛伊",
-      "t": "异界的救世主",
+      "t": "「异界的救世主」",
       "r": "cosmos",
       "e": "cryo",
       "w": "弓",
       "s": 5,
       "v": "2021.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Aloy.png",
-      "bio": "来自异世界的诺拉族猎手，穿越星海降临提瓦特。"
+      "bio": "曾经是流放者，如今则是无比机敏的猎手。随时准备着为了正当之事而挽弓放箭。",
+      "constellation": "诺拉勇者座",
+      "native": "游侠",
+      "cv_chs": "沐霏",
+      "cv_jp": "高垣彩阳",
+      "birthday": "4月4日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aloy.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Aloy.png"
     },
     {
       "n": "宵宫",
-      "t": "Yoimiya",
+      "t": "琉焰华舞",
       "r": "inazuma",
       "e": "pyro",
       "w": "弓",
       "s": 5,
       "v": "2021.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Yoimiya.png",
-      "bio": "拥有火元素力量的弓使用者，实装于 2021.08。"
+      "bio": "「长野原烟花店」店长，「夏祭的女王」，将人们的愿望寄托于烟花中的能工巧匠。",
+      "constellation": "琉金座",
+      "native": "长野原烟花店",
+      "cv_chs": "金娜",
+      "cv_jp": "植田佳奈",
+      "birthday": "6月21日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yoimiya.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Yoimiya.png"
     },
     {
       "n": "早柚",
-      "t": "Sayu",
+      "t": "忍里之貉",
       "r": "inazuma",
       "e": "anemo",
       "w": "双手剑",
       "s": 4,
       "v": "2021.08",
       "icon": "assets/img/avatars/UI_AvatarIcon_Sayu.png",
-      "bio": "拥有风元素力量的双手剑使用者，实装于 2021.08。"
+      "bio": "隶属于「终末番」的忍者。身形小巧，总像没睡饱一样。",
+      "constellation": "小貉座",
+      "native": "终末番",
+      "cv_chs": "Sakula小舞",
+      "cv_jp": "洲崎绫",
+      "birthday": "10月19日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sayu.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Sayu.png"
     },
     {
       "n": "神里绫华",
@@ -1884,7 +2743,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.07",
       "icon": "assets/img/avatars/UI_AvatarIcon_Ayaka.png",
-      "bio": "社奉行神里家大小姐，端庄优雅的「白鹭公主」。"
+      "bio": "稻妻「社奉行」神里家的大小姐。端庄而文雅，聪慧又坚韧。",
+      "constellation": "雪鹤座",
+      "native": "社奉行",
+      "cv_chs": "小N",
+      "cv_jp": "早见沙织",
+      "birthday": "9月28日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Ayaka.png"
     },
     {
       "n": "枫原万叶",
@@ -1895,7 +2761,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.06",
       "icon": "assets/img/avatars/UI_AvatarIcon_Kazuha.png",
-      "bio": "稻妻落魄武士名门之后，曾以双神之眼接下无想的一刀。"
+      "bio": "来自稻妻的浪人武士，如今栖身于璃月船队「南十字」中。性情温和而洒脱，心中埋藏着许多往事。",
+      "constellation": "枫红座",
+      "native": "南十字船队",
+      "cv_chs": "斑马",
+      "cv_jp": "岛崎信长",
+      "birthday": "10月29日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Kazuha.png"
     },
     {
       "n": "优菈",
@@ -1906,7 +2779,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.05",
       "icon": "assets/img/avatars/UI_AvatarIcon_Eula.png",
-      "bio": "旧贵族劳伦斯家族后裔，西风骑士团游击小队队长。"
+      "bio": "古老家族出身的「浪花骑士」，西风骑士团游击小队队长。身为旧贵族后裔却加入了堪称死对头的西风骑士团，该事件至今仍是蒙德一大谜团。",
+      "constellation": "浪沫座",
+      "native": "西风骑士团",
+      "cv_chs": "子音",
+      "cv_jp": "佐藤利奈",
+      "birthday": "10月25日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Eula.png"
     },
     {
       "n": "烟绯",
@@ -1917,18 +2797,32 @@ window.TEYVAT_DATA = {
       "s": 4,
       "v": "2021.04",
       "icon": "assets/img/avatars/UI_AvatarIcon_Feiyan.png",
-      "bio": "混有仙兽血脉的璃月港知名律法咨询师，于契约与法典条文间游刃有余。"
+      "bio": "活跃在璃月港的知名律法咨询师，混有仙兽血脉的精明少女。",
+      "constellation": "法兽座",
+      "native": "烟绯律法咨询事务所",
+      "cv_chs": "苏子芜",
+      "cv_jp": "花守由美里",
+      "birthday": "7月28日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Feiyan.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Feiyan.png"
     },
     {
       "n": "罗莎莉亚",
-      "t": "Rosaria",
+      "t": "棘冠恩典",
       "r": "mondstadt",
       "e": "cryo",
       "w": "长柄武器",
       "s": 4,
       "v": "2021.04",
       "icon": "assets/img/avatars/UI_AvatarIcon_Rosaria.png",
-      "bio": "拥有冰元素力量的长柄武器使用者，实装于 2021.04。"
+      "bio": "除了打扮哪里都不像神职人员的修女。冷淡的言行中透着锐利。总是单独行动。",
+      "constellation": "荆冠座",
+      "native": "西风教会",
+      "cv_chs": "张安琪",
+      "cv_jp": "加隈亚衣",
+      "birthday": "1月24日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Rosaria.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Rosaria.png"
     },
     {
       "n": "胡桃",
@@ -1939,7 +2833,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.03",
       "icon": "assets/img/avatars/UI_AvatarIcon_Hutao.png",
-      "bio": "往生堂第七十七代堂主，古灵精怪却对生死边界怀有深沉敬意。"
+      "bio": "「往生堂」七十七代堂主，年纪轻轻就已主掌璃月的葬仪事务。",
+      "constellation": "引蝶座",
+      "native": "往生堂",
+      "cv_chs": "陶典",
+      "cv_jp": "高桥李依",
+      "birthday": "7月15日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Hutao.png"
     },
     {
       "n": "魈",
@@ -1950,7 +2851,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.02",
       "icon": "assets/img/avatars/UI_AvatarIcon_Xiao.png",
-      "bio": "金鹏大将，独居望舒客栈默默镇压妖邪业障。"
+      "bio": "守护璃月的仙人，「夜叉」。美号「降魔大圣」，妙称「护法夜叉大将」。",
+      "constellation": "金翅鹏王座",
+      "native": "璃月仙人",
+      "cv_chs": "kinsen",
+      "cv_jp": "松冈祯丞",
+      "birthday": "4月17日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Xiao.png"
     },
     {
       "n": "甘雨",
@@ -1961,7 +2869,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2021.01",
       "icon": "assets/img/avatars/UI_AvatarIcon_Ganyu.png",
-      "bio": "月海亭半仙秘书，数千年来兢兢业业为璃月七星处理政务。"
+      "bio": "月海亭的秘书，体内流淌着仙兽「麒麟」的血脉。",
+      "constellation": "仙麟座",
+      "native": "月海亭",
+      "cv_chs": "林簌",
+      "cv_jp": "上田丽奈",
+      "birthday": "12月2日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Ganyu.png"
     },
     {
       "n": "阿贝多",
@@ -1972,7 +2887,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Albedo.png",
-      "bio": "西风骑士团首席炼金术士，诞生自黄金莱茵多特的「白垩层」造物。"
+      "bio": "西风骑士团首席炼金术士兼调查小队队长，被称做「白垩之子」的天才。",
+      "constellation": "白垩之子座",
+      "native": "西风骑士团",
+      "cv_chs": "Mace",
+      "cv_jp": "野岛健儿",
+      "birthday": "9月13日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Albedo.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Albedo.png"
     },
     {
       "n": "钟离",
@@ -1983,40 +2905,68 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Zhongli.png",
-      "bio": "往生堂神秘客卿，实为守护璃月三千七百年的岩王帝君摩拉克斯。"
+      "bio": "被「往生堂」请来的神秘客人，知识渊博，对各种事物都颇有见地。",
+      "constellation": "岩王帝君座",
+      "native": "璃月港",
+      "cv_chs": "彭博",
+      "cv_jp": "前野智昭",
+      "birthday": "12月31日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Zhongli.png"
     },
     {
       "n": "辛焱",
-      "t": "Xinyan",
+      "t": "燥热旋律",
       "r": "liyue",
       "e": "pyro",
       "w": "双手剑",
       "s": 4,
       "v": "2020.12",
       "icon": "assets/img/avatars/UI_AvatarIcon_Xinyan.png",
-      "bio": "拥有火元素力量的双手剑使用者，实装于 2020.12。"
+      "bio": "璃月港唯一的摇滚乐手，以音乐和热情歌颂着对「成见」的反抗。",
+      "constellation": "红檀四弦座",
+      "native": "「红弦」",
+      "cv_chs": "王雅欣",
+      "cv_jp": "高桥智秋",
+      "birthday": "10月16日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xinyan.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Xinyan.png"
     },
     {
       "n": "达达利亚",
-      "t": "公子",
+      "t": "「公子」",
       "r": "snezhnaya",
       "e": "hydro",
       "w": "弓",
       "s": 5,
       "v": "2020.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Tartaglia.png",
-      "bio": "愚人众执行官第十一席，来自至冬的纯粹武人，深渊经历赋予他无尽战意。"
+      "bio": "愚人众执行官第十一位，「公子」，其战绩威名远扬。",
+      "constellation": "鲸天座",
+      "native": "愚人众",
+      "cv_chs": "鱼冻",
+      "cv_jp": "木村良平",
+      "birthday": "7月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Tartaglia.png"
     },
     {
       "n": "迪奥娜",
-      "t": "Diona",
+      "t": "猫尾特调",
       "r": "mondstadt",
       "e": "cryo",
       "w": "弓",
       "s": 4,
       "v": "2020.11",
       "icon": "assets/img/avatars/UI_AvatarIcon_Diona.png",
-      "bio": "拥有冰元素力量的弓使用者，实装于 2020.11。"
+      "bio": "遗传了稀薄的「非人」血统的少女，「猫尾酒馆」的超人气调酒师。",
+      "constellation": "小猫座",
+      "native": "猫尾酒馆",
+      "cv_chs": "诺亚",
+      "cv_jp": "井泽诗织",
+      "birthday": "1月18日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diona.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Diona.png"
     },
     {
       "n": "琴",
@@ -2027,7 +2977,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Qin.png",
-      "bio": "正直严谨的西风骑士团代理团长，始终守护着蒙德的和平与自由。"
+      "bio": "正直严谨的蒲公英骑士，蒙德西风骑士团的代理团长。",
+      "constellation": "幼狮座",
+      "native": "西风骑士团",
+      "cv_chs": "林簌",
+      "cv_jp": "斋藤千和",
+      "birthday": "3月14日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qin.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Qin.png"
     },
     {
       "n": "丽莎",
@@ -2038,18 +2995,32 @@ window.TEYVAT_DATA = {
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Lisa.png",
-      "bio": "曾是须弥教令院两百年一遇的天才魔女，如今管理着蒙德图书馆。"
+      "bio": "慵懒而博学的图书管理员，须弥教令院「两百年一见」的天才毕业生。",
+      "constellation": "沙漏座",
+      "native": "西风骑士团",
+      "cv_chs": "钟可",
+      "cv_jp": "田中理惠",
+      "birthday": "6月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lisa.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Lisa.png"
     },
     {
       "n": "芭芭拉",
-      "t": "Barbara",
+      "t": "闪耀偶像",
       "r": "mondstadt",
       "e": "hydro",
       "w": "法器",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Barbara.png",
-      "bio": "拥有水元素力量的法器使用者，实装于 2020.09。"
+      "bio": "蒙德城的大家都喜欢芭芭拉。「偶像」这个词是她从一本杂志里看到的。",
+      "constellation": "金杯座",
+      "native": "西风教会",
+      "cv_chs": "宋媛媛",
+      "cv_jp": "鬼头明里",
+      "birthday": "7月5日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Barbara.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Barbara.png"
     },
     {
       "n": "凯亚",
@@ -2060,7 +3031,14 @@ window.TEYVAT_DATA = {
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Kaeya.png",
-      "bio": "西风骑士团骑兵队长，身负坎瑞亚王族末裔的深沉秘密。"
+      "bio": "异国面容的剑斗士，西风骑士团的头脑派人物。",
+      "constellation": "孔雀羽座",
+      "native": "西风骑士团",
+      "cv_chs": "孙晔",
+      "cv_jp": "鸟海浩辅",
+      "birthday": "11月30日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaeya.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Kaeya.png"
     },
     {
       "n": "迪卢克",
@@ -2071,18 +3049,32 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Diluc.png",
-      "bio": "晨曦酒庄庄主，以暗夜英雄的身份在黑夜中独自捍卫蒙德。"
+      "bio": "坐拥蒙德大半酒业的贵公子，财力、人望、能力都令人无法小觑。",
+      "constellation": "夜枭座",
+      "native": "晨曦酒庄",
+      "cv_chs": "马洋",
+      "cv_jp": "小野贤章",
+      "birthday": "4月30日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Diluc.png"
     },
     {
       "n": "雷泽",
-      "t": "Razor",
+      "t": "狼少年",
       "r": "mondstadt",
       "e": "electro",
       "w": "双手剑",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Razor.png",
-      "bio": "拥有雷元素力量的双手剑使用者，实装于 2020.09。"
+      "bio": "住在蒙德地区奔狼领，远离城市与人群，和狼一同生活的少年。直觉锐利，身姿迅捷。",
+      "constellation": "小狼座",
+      "native": "奔狼领",
+      "cv_chs": "周帅",
+      "cv_jp": "内山昂辉",
+      "birthday": "9月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Razor.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Razor.png"
     },
     {
       "n": "安柏",
@@ -2093,7 +3085,14 @@ window.TEYVAT_DATA = {
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Ambor.png",
-      "bio": "充满活力的西风骑士团侦察骑士，旅行者在提瓦特结识的首批挚友。"
+      "bio": "永远充满活力的女孩，骑士团最优秀，同时也是最后的侦察骑士。",
+      "constellation": "小兔座",
+      "native": "西风骑士团",
+      "cv_chs": "蔡书瑾",
+      "cv_jp": "石见舞菜香",
+      "birthday": "8月10日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ambor.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Ambor.png"
     },
     {
       "n": "温迪",
@@ -2104,40 +3103,68 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Venti.png",
-      "bio": "蒙德城诸多吟游诗人中的一位，真实身份是尘世七执政之一的风神巴巴托斯。"
+      "bio": "蒙德城诸多吟游诗人中的一位，自由自在地穿行在街头巷尾。",
+      "constellation": "歌仙座",
+      "native": "蒙德城",
+      "cv_chs": "喵酱",
+      "cv_jp": "村濑步",
+      "birthday": "6月16日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Venti.png"
     },
     {
       "n": "香菱",
-      "t": "Xiangling",
+      "t": "万民百味",
       "r": "liyue",
       "e": "pyro",
       "w": "长柄武器",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Xiangling.png",
-      "bio": "拥有火元素力量的长柄武器使用者，实装于 2020.09。"
+      "bio": "来自璃月、名声在外的少女厨师，对料理之道极具热情，拿手麻辣菜肴堪称一绝。",
+      "constellation": "长杓座",
+      "native": "万民堂",
+      "cv_chs": "小N",
+      "cv_jp": "小泽亚李",
+      "birthday": "11月2日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiangling.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Xiangling.png"
     },
     {
       "n": "北斗",
-      "t": "Beidou",
+      "t": "无冕的龙王",
       "r": "liyue",
       "e": "electro",
       "w": "双手剑",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Beidou.png",
-      "bio": "拥有雷元素力量的双手剑使用者，实装于 2020.09。"
+      "bio": "武装船队「南十字」的首领，豪快的大姐头。",
+      "constellation": "南天海山座",
+      "native": "南十字船队",
+      "cv_chs": "唐雅菁",
+      "cv_jp": "小清水亚美",
+      "birthday": "2月14日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Beidou.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Beidou.png"
     },
     {
       "n": "行秋",
-      "t": "Xingqiu",
+      "t": "少年春衫薄",
       "r": "liyue",
       "e": "hydro",
       "w": "单手剑",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Xingqiu.png",
-      "bio": "拥有水元素力量的单手剑使用者，实装于 2020.09。"
+      "bio": "经常能在书摊看到的少年人。手执长剑，胸中常怀侠义之心。",
+      "constellation": "锦织座",
+      "native": "飞云商会",
+      "cv_chs": "唐雅菁",
+      "cv_jp": "皆川纯子",
+      "birthday": "10月9日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Xingqiu.png"
     },
     {
       "n": "凝光",
@@ -2148,7 +3175,14 @@ window.TEYVAT_DATA = {
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Ningguang.png",
-      "bio": "璃月七星之「天权星」，群玉阁之主，执掌商业律法与璃月财富脉络。"
+      "bio": "「璃月七星」中的「天权」，其名下财富之多，全大陆鲜有人能望其项背。",
+      "constellation": "玑衡仪座",
+      "native": "璃月七星",
+      "cv_chs": "杜冥鸦",
+      "cv_jp": "大原沙耶香",
+      "birthday": "8月26日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ningguang.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Ningguang.png"
     },
     {
       "n": "可莉",
@@ -2159,62 +3193,104 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Klee.png",
-      "bio": "西风骑士团火花骑士，魔女艾莉丝之女，热爱蹦蹦炸弹与星落湖炸鱼。"
+      "bio": "西风骑士团禁闭室的常客，蒙德的爆破大师。人称「逃跑的太阳」。",
+      "constellation": "四叶草座",
+      "native": "西风骑士团",
+      "cv_chs": "花玲",
+      "cv_jp": "久野美咲",
+      "birthday": "7月27日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Klee.png"
     },
     {
       "n": "菲谢尔",
-      "t": "Fischl",
+      "t": "断罪皇女！！",
       "r": "mondstadt",
       "e": "electro",
       "w": "弓",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Fischl.png",
-      "bio": "拥有雷元素力量的弓使用者，实装于 2020.09。"
+      "bio": "自称「断罪之皇女」，与名为奥兹的漆黑夜鸦同行的神秘少女。",
+      "constellation": "幻鸦座",
+      "native": "冒险家协会",
+      "cv_chs": "Mace&赵悦程",
+      "cv_jp": "内田真礼&增谷康纪",
+      "birthday": "5月27日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Fischl.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Fischl.png"
     },
     {
       "n": "班尼特",
-      "t": "Bennett",
+      "t": "命运试金石",
       "r": "mondstadt",
       "e": "pyro",
       "w": "单手剑",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Bennett.png",
-      "bio": "拥有火元素力量的单手剑使用者，实装于 2020.09。"
+      "bio": "蒙德的冒险家少年，拥有与他的善良毫不相称的霉运。",
+      "constellation": "险路座",
+      "native": "冒险家协会",
+      "cv_chs": "穆雪婷",
+      "cv_jp": "逢坂良太",
+      "birthday": "2月29日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Bennett.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Bennett.png"
     },
     {
       "n": "诺艾尔",
-      "t": "Noelle",
+      "t": "未授勋之花",
       "r": "mondstadt",
       "e": "geo",
       "w": "双手剑",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Noel.png",
-      "bio": "拥有岩元素力量的双手剑使用者，实装于 2020.09。"
+      "bio": "「西风骑士团」的可靠女仆，梦想有一天能成为正式的骑士。",
+      "constellation": "心护座",
+      "native": "西风骑士团",
+      "cv_chs": "宴宁",
+      "cv_jp": "高尾奏音",
+      "birthday": "3月21日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Noel.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Noel.png"
     },
     {
       "n": "七七",
-      "t": "Qiqi",
+      "t": "冻冻回魂夜",
       "r": "liyue",
       "e": "cryo",
       "w": "单手剑",
       "s": 5,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Qiqi.png",
-      "bio": "拥有冰元素力量的单手剑使用者，实装于 2020.09。"
+      "bio": "药庐「不卜庐」的采药姑娘兼学徒，面色苍白如纸的不死之人。话很少，也没有什么表情。",
+      "constellation": "三清铃座",
+      "native": "不卜庐",
+      "cv_chs": "宴宁",
+      "cv_jp": "田村由加莉",
+      "birthday": "3月3日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qiqi.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Qiqi.png"
     },
     {
       "n": "重云",
-      "t": "Chongyun",
+      "t": "雪融有踪",
       "r": "liyue",
       "e": "cryo",
       "w": "双手剑",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Chongyun.png",
-      "bio": "拥有冰元素力量的双手剑使用者，实装于 2020.09。"
+      "bio": "驱邪世家出身的年轻方士，为压制自身的「纯阳之体」费尽心思。",
+      "constellation": "乾坤锋座",
+      "native": "天衡方士",
+      "cv_chs": "kinsen",
+      "cv_jp": "齐藤壮马",
+      "birthday": "9月7日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chongyun.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Chongyun.png"
     },
     {
       "n": "莫娜",
@@ -2225,7 +3301,14 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Mona.png",
-      "bio": "神秘而高傲的占星术士，虽囊中羞涩却绝不以占星术牟利。"
+      "bio": "神秘的少女占星术士，声称自己是「伟大的占星术士莫娜」，拥有与名号相符的不俗实力，博学而高傲。",
+      "constellation": "映天座",
+      "native": "蒙德城",
+      "cv_chs": "陈婷婷",
+      "cv_jp": "小原好美",
+      "birthday": "8月31日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Mona.png"
     },
     {
       "n": "刻晴",
@@ -2236,18 +3319,32 @@ window.TEYVAT_DATA = {
       "s": 5,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Keqing.png",
-      "bio": "璃月七星之「玉衡星」，掌管土地与建设，坚信人治时代应由凡人亲手开拓。"
+      "bio": "璃月七星之一，玉衡星。对「帝君一言而决的璃月」颇有微词——但实际上，神挺欣赏她这样的人。",
+      "constellation": "金紫定垂座",
+      "native": "璃月七星",
+      "cv_chs": "谢莹",
+      "cv_jp": "喜多村英梨",
+      "birthday": "11月20日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Keqing.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Keqing.png"
     },
     {
       "n": "砂糖",
-      "t": "Sucrose",
+      "t": "无害甜度",
       "r": "mondstadt",
       "e": "anemo",
       "w": "法器",
       "s": 4,
       "v": "2020.09",
       "icon": "assets/img/avatars/UI_AvatarIcon_Sucrose.png",
-      "bio": "拥有风元素力量的法器使用者，实装于 2020.09。"
+      "bio": "对万物充满好奇的炼金术士，「生物炼金」学派的研究者。",
+      "constellation": "烧瓶座",
+      "native": "西风骑士团",
+      "cv_chs": "小敢",
+      "cv_jp": "藤田茜",
+      "birthday": "11月26日",
+      "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sucrose.png",
+      "splash_fallback": "https://enka.network/ui/UI_Gacha_AvatarImg_Sucrose.png"
     }
   ]
 };

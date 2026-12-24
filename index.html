@@ -427,24 +427,32 @@
         const ch = D.chapters.find((x) => x.id === chapterId) || D.chapters[0];
         document.body.setAttribute("data-theme", ch.element);
         renderTimeline();
+        const actDetailsHtml = (ch.actDetails || []).length
+          ? `<div class="act-detail-list">
+               ${ch.actDetails.map((a) => `
+                 <div class="act-detail-item">
+                   <div class="act-detail-title">${a.title}</div>
+                   <div class="act-detail-text">${a.text}</div>
+                 </div>`).join("")}
+             </div>`
+          : `<ul class="acts-list">${ch.acts.map((a) => `<li>${a}</li>`).join("")}</ul>`;
+
         storyDossier.innerHTML = `
           <div>
             <div style="font-size:12px;letter-spacing:3px;color:var(--accent);margin-bottom:6px;">${ch.num} · VER ${ch.version}</div>
-            <h3 style="font-family:var(--serif);font-size:30px;color:#fff;margin-bottom:6px;">${ch.title}</h3>
-            <ul class="acts-list">${ch.acts.map((a) => `<li>${a}</li>`).join("")}</ul>
+            <h3 style="font-family:var(--serif);font-size:30px;color:#fff;margin-bottom:8px;">${ch.title}</h3>
+            <p class="story-summary" style="margin-bottom:16px;">${ch.summary}</p>
             <div class="revelation-card"><small>✦ 世界真相与核心伏笔</small>${ch.revelation}</div>
-          </div>
-          <div style="display:flex;flex-direction:column;justify-content:space-between;">
-            <div>
-              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:10px;">剧情脉络</div>
-              <p class="story-summary">${ch.summary}</p>
-              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);">核心登场角色</div>
-              <div class="mini-avatar-row" style="margin-top:10px;">${ch.keyChars.map(avatarChip).join("")}</div>
-            </div>
-            <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;">
+            <div style="font-size:12px;letter-spacing:2px;color:var(--gold);margin-top:20px;">核心登场角色</div>
+            <div class="mini-avatar-row" style="margin-top:10px;">${ch.keyChars.map(avatarChip).join("")}</div>
+            <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;">
               <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="jumpToNation('${ch.regionId}')">前往国度：${REGION_NAMES[ch.regionId]}</button>
               <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="jumpToRegionChars('${ch.regionId}')">筛选${REGION_NAMES[ch.regionId]}角色</button>
             </div>
+          </div>
+          <div>
+            <div style="font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:8px;">分幕剧情详述（共 ${(ch.actDetails || ch.acts).length} 幕）</div>
+            ${actDetailsHtml}
           </div>
         `;
       }
@@ -526,29 +534,65 @@
         const el = D.elements[c.e];
         const relatedChapters = D.chapters.filter((ch) => ch.keyChars.includes(c.n));
         const relatedFactions = D.factions.filter((f) => f.members.includes(c.n));
+        const splashSrc = c.splash || c.icon;
+        const splashFallback = c.splash_fallback || c.icon;
 
         modalBody.innerHTML = `
           <button class="modal-close" onclick="closeCharModal()" aria-label="关闭">×</button>
-          <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-bottom:18px;">
-            <img src="${c.icon}" alt="${c.n}" style="width:110px;height:110px;object-fit:cover;border-radius:12px;background:${el.bg};border:1px solid ${el.color};" />
-            <div>
-              <span class="element-pill" style="color:${el.color};margin-bottom:8px;">${el.name}元素 · ${"★".repeat(c.s)}</span>
-              <h3 style="font-family:var(--serif);font-size:32px;color:#fff;line-height:1.15;">${c.n}</h3>
-              <div style="font-size:14px;color:var(--gold);margin-top:4px;">${c.t}</div>
+          <div class="char-modal-layout" style="--m-el-bg:${el.bg};">
+            <div class="char-modal-splash-col">
+              <img id="modalSplashImg" class="char-modal-splash" src="${splashSrc}" alt="${c.n} 全身立绘"
+                   onclick="openSplashLightbox(this.src, '${c.n} · ${c.t}')"
+                   onerror="if(this.dataset.step!=='1'){this.dataset.step='1';this.src='${splashFallback}';}else{this.onerror=null;this.src='${c.icon}';this.style.maxHeight='240px';}" />
+              <span class="splash-hint">🔍 点击全身立绘放大预览</span>
+            </div>
+            <div class="char-modal-info-col">
+              <div>
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+                  <img src="${c.icon}" alt="${c.n}" style="width:56px;height:56px;border-radius:10px;background:${el.bg};border:1px solid ${el.color};object-fit:cover;" />
+                  <div>
+                    <span class="element-pill" style="color:${el.color};margin-bottom:4px;">${el.name}元素 · ${"★".repeat(c.s)}</span>
+                    <h3 style="font-family:var(--serif);font-size:30px;color:#fff;line-height:1.1;">${c.n}</h3>
+                    <div style="font-size:13.5px;color:var(--gold);margin-top:2px;">${c.t}</div>
+                  </div>
+                </div>
+
+                <div class="meta-grid" style="grid-template-columns:repeat(2,1fr);margin:12px 0 16px;">
+                  <div class="meta-item"><span>所属界域 / 组织</span><strong>${c.native || REGION_NAMES[c.r]}</strong></div>
+                  <div class="meta-item"><span>命之座</span><strong>${c.constellation || "—"}</strong></div>
+                  <div class="meta-item"><span>武器类型</span><strong>${c.w}</strong></div>
+                  <div class="meta-item"><span>生日 / 实装</span><strong>${c.birthday || "—"} · ${c.v}</strong></div>
+                  <div class="meta-item"><span>汉语 CV</span><strong>${c.cv_chs || "—"}</strong></div>
+                  <div class="meta-item"><span>日语 CV</span><strong>${c.cv_jp || "—"}</strong></div>
+                </div>
+
+                <div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-bottom:6px;">官方档案简介</div>
+                <p style="font-size:14.5px;color:#e5dfd4;line-height:1.85;margin-bottom:16px;">${c.bio}</p>
+
+                ${relatedFactions.length ? `<div style="margin-bottom:12px;"><div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-bottom:6px;">关联势力</div><div class="char-chip-row">${relatedFactions.map((f) => `<span class="char-chip">${f.name}</span>`).join("")}</div></div>` : ""}
+                ${relatedChapters.length ? `<div><div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-bottom:6px;">登场主线章节</div><div class="char-chip-row">${relatedChapters.map((ch) => `<button class="char-chip" onclick="closeCharModal();jumpToChapter('${ch.id}')">${ch.num} · ${ch.title}</button>`).join("")}</div></div>` : ""}
+              </div>
             </div>
           </div>
-          <div class="meta-grid">
-            <div class="meta-item"><span>所属界域</span><strong>${REGION_NAMES[c.r]}</strong></div>
-            <div class="meta-item"><span>武器类型</span><strong>${c.w}</strong></div>
-            <div class="meta-item"><span>实装时间</span><strong>${c.v}</strong></div>
-            <div class="meta-item"><span>元素属性</span><strong style="color:${el.color}">${el.name} (${el.en})</strong></div>
-          </div>
-          <p style="font-size:15px;color:#e2ddd3;line-height:1.85;margin-bottom:18px;">${c.bio}</p>
-          ${relatedFactions.length ? `<div style="margin-bottom:14px;"><div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-bottom:6px;">所属势力</div><div class="char-chip-row">${relatedFactions.map((f) => `<span class="char-chip">${f.name}</span>`).join("")}</div></div>` : ""}
-          ${relatedChapters.length ? `<div><div style="font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-bottom:6px;">关联主线章节</div><div class="char-chip-row">${relatedChapters.map((ch) => `<button class="char-chip" onclick="closeCharModal();jumpToChapter('${ch.id}')">${ch.num} · ${ch.title}</button>`).join("")}</div></div>` : ""}
         `;
         modal.classList.add("open");
         document.body.style.overflow = "hidden";
+      };
+
+      window.openSplashLightbox = function (src, caption) {
+        const lb = document.createElement("div");
+        lb.className = "lightbox open";
+        lb.innerHTML = `
+          <button class="lb-btn lb-close" aria-label="关闭">×</button>
+          <div class="lightbox-inner">
+            <img src="${src}" alt="${caption}" style="max-height:86vh;background:radial-gradient(circle, rgba(220,194,138,0.16), transparent 72%);" />
+            <div class="lightbox-caption">${caption}</div>
+          </div>
+        `;
+        lb.addEventListener("click", (e) => {
+          if (e.target === lb || e.target.classList.contains("lb-close")) lb.remove();
+        });
+        document.body.appendChild(lb);
       };
       window.closeCharModal = () => { modal.classList.remove("open"); document.body.style.overflow = ""; };
       modal.addEventListener("click", (e) => { if (e.target === modal) closeCharModal(); });
