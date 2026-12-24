@@ -3,194 +3,473 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>提瓦特大陆 HUST 分校 · 原神主题风物与角色图鉴</title>
+  <title>提瓦特大陆 · 尘世七国全纪元编年史</title>
   <link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body data-theme="geo">
   <canvas id="starfield"></canvas>
 
   <header class="site-nav">
-    <a class="nav-brand" href="index.html">
-      <span class="nav-brand-dot"></span>
-      <span>提瓦特大陆 · HUST 分校</span>
+    <a class="nav-brand" href="#top">
+      <span class="nav-brand-diamond"></span>
+      <span>提瓦特大陆</span>
     </a>
     <nav class="nav-links">
-      <a class="nav-link active" href="index.html">首页</a>
-      <a class="nav-link" href="web/maps.html">提瓦特地图</a>
-      <a class="nav-link" href="web/character.html">角色图鉴</a>
+      <a class="nav-link active" href="#nations">尘世七国</a>
+      <a class="nav-link" href="#chronicle">魔神任务</a>
+      <a class="nav-link" href="#roster">全角色图鉴</a>
+      <a class="nav-link" href="web/maps.html">互动大地图</a>
       <a class="nav-link" href="https://wangyuhanabc.gitee.io/cs2109/" target="_blank" rel="noopener">CS2109</a>
-      <a class="nav-link" href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">314 寝室主页</a>
+      <a class="nav-link" href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">314 主页</a>
     </nav>
   </header>
 
-  <!-- Immersive Hero Banner with Switchable Original Artwork -->
-  <section class="hero">
+  <!-- Cinematic Hero -->
+  <section class="hero" id="top">
     <div class="hero-bg" id="heroBg" style="background-image: url('image/hello.png');"></div>
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-      <div class="hero-badge">✦ 华中科技大学 CS2109 · 大一网页作品现代重制版 ✦</div>
-      <h1 class="hero-title">提瓦特大陆 HUST 分校</h1>
-      <p class="hero-subtitle">
-        跨越蒙德的风与璃月的岩，邂逅性格各异的同伴。保留 2021 年大一课程作业的全部原始图文情怀，以现代响应式暗金星空设计重新演绎。
-      </p>
-      <div class="hero-actions">
-        <a class="btn-gold" href="web/maps.html">✦ 探索互动提瓦特地图</a>
-        <a class="btn-outline" href="web/character.html">进入璃月角色档案 →</a>
+    <div class="hero-vignette"></div>
+
+    <div class="container hero-center">
+      <div class="ornament-kicker">TEYVAT CHRONICLE · 1.0 — 6.5</div>
+      <h1 class="hero-title">提瓦特大陆</h1>
+      <p class="hero-sub">尘世七国疆域 · 魔神任务主线编年 · 全角色星海图鉴</p>
+
+      <div class="hero-cta-row">
+        <a class="btn-primary" href="#nations">踏上七国之旅</a>
+        <a class="btn-ghost" href="#chronicle">纵览魔神任务</a>
+        <a class="btn-ghost" href="#roster">检索全角色图鉴</a>
       </div>
-      <div class="hero-switcher" aria-label="切换首屏原画背景">
-        <button class="hero-dot active" data-bg="image/hello.png">星海启程</button>
-        <button class="hero-dot" data-bg="image/QQ图片20210807163346.jpg">尘世闲游</button>
-        <button class="hero-dot" data-bg="image/璃月港.png">璃月千帆</button>
-        <button class="hero-dot" data-bg="image/蒙德城.png">蒙德风城</button>
+
+      <div class="hero-metrics">
+        <div class="metric-item">
+          <div class="metric-num" id="statRegions">7</div>
+          <div class="metric-lbl">已开放国度与边疆</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num" id="statChapters">8</div>
+          <div class="metric-lbl">魔神任务主线篇章</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num" id="statChars">100+</div>
+          <div class="metric-lbl">实装可玩角色</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num">1.0 – 6.5</div>
+          <div class="metric-lbl">蒙德至空月之歌</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Four Core Portals (Modernized from Original 4-Column Table) -->
-  <section class="section">
+  <!-- Chapter 1: Seven Nations & Regions -->
+  <section class="section" id="nations">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-kicker">TELEPORT WAYPOINTS</div>
-        <h2 class="section-title">传送锚点 · 站内与校园导览</h2>
-        <p class="section-desc">完整保留原主页四大入口，修复固定像素表格变形问题，升级为玻璃态悬浮卡片。</p>
+      <div class="section-head">
+        <div class="ornament-kicker">SEVEN NATIONS &amp; FRONTIERS</div>
+        <h2 class="section-title">尘世七国 · 疆域画卷</h2>
+        <p class="section-lead">从果酒湖畔的自由之风到挪德卡莱的霜月永夜，切换国度探索神明理想、代表子区域与关联主线。</p>
       </div>
 
-      <div class="grid-4">
-        <a class="glass-card reveal" href="web/maps.html">
-          <div class="card-media">
-            <img src="image/璃月港.png" alt="提瓦特地点图鉴" loading="lazy" />
-            <span class="card-tag">互动地图</span>
-          </div>
-          <div class="card-body">
-            <h3>地点图鉴 · 蒙德与璃月</h3>
-            <p>支持自由缩放、拖拽的提瓦特大地图，收录蒙德城、晨曦酒庄、璃月港、轻策庄等 8 大实景地标。</p>
-            <span class="card-link-hint">展开风物地图 →</span>
-          </div>
-        </a>
-
-        <a class="glass-card reveal" href="web/character.html">
-          <div class="card-media">
-            <img src="image/绯云坡.png" alt="璃月角色图鉴" loading="lazy" />
-            <span class="card-tag">角色档案</span>
-          </div>
-          <div class="card-body">
-            <h3>人物图鉴 · 璃月三姝</h3>
-            <p>云堇、刻晴、烟绯专属元素配色主题档案页，完整呈现故事文本与可点击放大的高清设定画廊。</p>
-            <span class="card-link-hint">查阅角色详情 →</span>
-          </div>
-        </a>
-
-        <a class="glass-card reveal" href="https://wangyuhanabc.gitee.io/cs2109/" target="_blank" rel="noopener">
-          <div class="card-media">
-            <img src="image/提瓦特大陆.jpg" alt="华科 CS2109 班级主页" loading="lazy" />
-            <span class="card-tag">HUST · CS2109</span>
-          </div>
-          <div class="card-body">
-            <h3>华科 CS2109 班级传送门</h3>
-            <p>源自 2021 年秋华中科技大学计算机类新生网页设计作业，记录大一初识前端与代码世界的起点。</p>
-            <span class="card-link-hint">前往班级主页 ↗</span>
-          </div>
-        </a>
-
-        <a class="glass-card reveal" href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">
-          <div class="card-media">
-            <img src="image/314.png" alt="314 寝室主页" style="object-fit: contain; padding: 18px; background: #10192d;" loading="lazy" />
-            <span class="card-tag">314 寝室</span>
-          </div>
-          <div class="card-body">
-            <h3>314 寝室传送锚点</h3>
-            <p>通往 314 寝室联名主页的专属传送门，保留当年室友们一起写静态网页的青春印记。</p>
-            <span class="card-link-hint">前往 314 主页 ↗</span>
-          </div>
-        </a>
-      </div>
+      <div class="nation-tabs" id="nationTabs"></div>
+      <div class="nation-stage" id="nationStage"></div>
     </div>
   </section>
 
-  <!-- Featured Characters Preview -->
-  <section class="section" style="padding-top: 24px;">
+  <!-- Chapter 2: Main Storyline (Archon Quests) -->
+  <section class="section" id="chronicle" style="padding-top: 28px;">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-kicker">CHARACTER ARCHIVE</div>
-        <h2 class="section-title">璃月风雅 · 角色速览</h2>
-        <p class="section-desc">三位人气璃月角色，分别以岩金、雷紫、火红元素光晕呈现。</p>
+      <div class="section-head">
+        <div class="ornament-kicker">ARCHON QUESTS</div>
+        <h2 class="section-title">魔神任务 · 主线编年史</h2>
+        <p class="section-lead">从《捕风的异乡人》到《空月之歌》，完整串联提瓦特核心剧情脉络、世界真相与登场角色。</p>
       </div>
 
-      <div class="grid-3">
-        <a class="char-card reveal" href="web/yunjin-001.html" style="--card-accent:#f2bd57;--card-glow:rgba(242,189,87,0.32);">
-          <img src="image/character/云瑾.jpg" alt="云堇" loading="lazy" />
-          <div class="char-card-overlay">
-            <span class="element-pill" style="color:#f2bd57;">◆ 岩 · 虹章书真意</span>
-            <div class="char-name">云堇</div>
-            <div class="char-title">红毹婵娟 · 云翰社当家</div>
-            <p class="char-quote">集剧作与演唱能力于一身的璃月戏曲名角，风格自成一派，雅致柔美。</p>
-          </div>
-        </a>
-
-        <a class="char-card reveal" href="web/keqing-002.html" style="--card-accent:#c084fc;--card-glow:rgba(192,132,252,0.34);">
-          <img src="image/character/刻晴.jpg" alt="刻晴" loading="lazy" />
-          <div class="char-card-overlay">
-            <span class="element-pill" style="color:#c084fc;">⚡ 雷 · 金紫定垂緌</span>
-            <div class="char-name">刻晴</div>
-            <div class="char-title">霆霓快雨 · 璃月七星玉衡星</div>
-            <p class="char-quote">掌管土地与建设，坚信人类命运理应由凡人亲手书写与掌控。</p>
-          </div>
-        </a>
-
-        <a class="char-card reveal" href="web/yanfei-003.html" style="--card-accent:#ff785a;--card-glow:rgba(255,120,90,0.32);">
-          <img src="image/character/烟妃.jpg" alt="烟绯" loading="lazy" />
-          <div class="char-card-overlay">
-            <span class="element-pill" style="color:#ff785a;">🔥 火 · 丹书立契</span>
-            <div class="char-name">烟绯</div>
-            <div class="char-title">智明无邪 · 璃月港知名律法咨询师</div>
-            <p class="char-quote">流淌着仙兽血脉的精明少女，于契约与法理的边界游刃有余。</p>
-          </div>
-        </a>
-      </div>
+      <div class="timeline-rail" id="timelineRail"></div>
+      <div class="story-dossier" id="storyDossier"></div>
     </div>
   </section>
 
-  <!-- Worldview Lore Section (Original Text Preserved) -->
-  <section class="section" style="padding-top: 24px;">
+  <!-- Chapter 3: Complete Playable Character Encyclopedia -->
+  <section class="section" id="roster" style="padding-top: 28px;">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-kicker">ABOUT GENSHIN IMPACT</div>
-        <h2 class="section-title">关于《原神》与提瓦特大陆</h2>
+      <div class="section-head">
+        <div class="ornament-kicker">CHARACTER ENCYCLOPEDIA</div>
+        <h2 class="section-title">提瓦特全角色图鉴</h2>
+        <p class="section-lead">收录蒙德、璃月、稻妻、须弥、枫丹、纳塔、挪德卡莱及异界全部实装角色，点击卡片即可查阅档案与关联主线。</p>
       </div>
-      <div class="lore-box reveal">
-        <p>《原神》（Genshin Impact）是由米哈游研发的一款 3D 开放世界冒险游戏，于 2020 年 9 月 28 日正式开启公测（iOS、Android、PC），于 2021 年 4 月 28 日登陆 PS5 平台，于 2021 年 6 月 9 日登陆 Epic 平台。</p>
-        <p>游戏发生在一个被称作“提瓦特”的幻想世界，玩家会扮演一位名为“旅行者”的神秘角色，在自由的旅行中邂逅性格各异、能力独特的同伴们，一起击败强敌，找回失散的亲人，同时逐步发掘“原神”的真相。</p>
-        <p>2021 年 12 月 10 日，《原神》获得 2021 TGA 最佳手游奖。</p>
+
+      <div class="roster-controls">
+        <div class="filter-row">
+          <div class="filter-group" id="regionFilters"></div>
+          <input type="search" id="charSearch" class="search-input" placeholder="搜索角色名 / 称号 / 武器..." />
+        </div>
+        <div class="filter-row">
+          <div class="filter-group" id="elementFilters"></div>
+          <div class="filter-group" id="starFilters">
+            <button class="f-btn active" data-star="all">全部星级</button>
+            <button class="f-btn" data-star="5">★★★★★ 五星</button>
+            <button class="f-btn" data-star="4">★★★★ 四星</button>
+            <span id="rosterCount" style="font-size:12.5px; color:var(--gold); margin-left:8px;"></span>
+          </div>
+        </div>
       </div>
+
+      <div class="roster-grid" id="rosterGrid"></div>
     </div>
   </section>
+
+  <!-- Character Chronicle Modal -->
+  <div class="modal-backdrop" id="charModal" role="dialog" aria-modal="true">
+    <div class="modal-card" id="charModalBody"></div>
+  </div>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-links">
-        <a href="index.html">首页</a>
-        <a href="web/maps.html">提瓦特地图</a>
-        <a href="web/character.html">角色图鉴</a>
-        <a href="web/yunjin-001.html">云堇</a>
-        <a href="web/keqing-002.html">刻晴</a>
-        <a href="web/yanfei-003.html">烟绯</a>
+        <a href="#top">返回顶部</a>
+        <a href="web/maps.html">提瓦特互动地图</a>
+        <a href="web/character.html">璃月三姝画廊</a>
+        <a href="https://wangyuhanabc.gitee.io/cs2109/" target="_blank" rel="noopener">HUST CS2109</a>
+        <a href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">314 寝室主页</a>
       </div>
-      <p>提瓦特大陆 HUST 分校 · 2021 大一网页作业 × 2026 现代前端重构版 · 仅供学习与纪念展示</p>
+      <p>提瓦特大陆 · HUST 分校 · 尘世七国风物与角色编年史</p>
     </div>
   </footer>
 
+  <script src="assets/js/teyvat-data.js"></script>
   <script src="assets/js/app.js"></script>
   <script>
-    // Hero backdrop switcher (replaces Dreamweaver MM_swapImage)
-    const heroBg = document.getElementById("heroBg");
-    const dots = document.querySelectorAll(".hero-dot");
-    dots.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        dots.forEach((d) => d.classList.remove("active"));
-        btn.classList.add("active");
-        heroBg.style.backgroundImage = `url('${btn.dataset.bg}')`;
+    (function () {
+      const D = window.TEYVAT_DATA;
+      const REGION_NAMES = {
+        all: "全部国度",
+        mondstadt: "蒙德",
+        liyue: "璃月",
+        inazuma: "稻妻",
+        sumeru: "须弥",
+        fontaine: "枫丹",
+        natlan: "纳塔",
+        nodkrai: "挪德卡莱",
+        other: "至冬·异界"
+      };
+
+      const EL_RGB = {
+        anemo: "87, 209, 176",
+        geo: "230, 184, 92",
+        electro: "182, 130, 255",
+        dendro: "125, 217, 87",
+        hydro: "77, 184, 255",
+        pyro: "255, 114, 82",
+        cryo: "140, 224, 255"
+      };
+
+      // Update Hero metrics
+      document.getElementById("statRegions").textContent = D.regions.length;
+      document.getElementById("statChapters").textContent = D.chapters.length;
+      document.getElementById("statChars").textContent = D.characters.length;
+
+      // ---------- 1. Seven Nations Atlas ----------
+      let activeRegionId = "liyue";
+      const nationTabs = document.getElementById("nationTabs");
+      const nationStage = document.getElementById("nationStage");
+
+      function renderNationTabs() {
+        nationTabs.innerHTML = D.regions.map((r) => `
+          <button class="nation-tab ${r.id === activeRegionId ? "active" : ""}"
+                  style="--tab-rgb:${EL_RGB[r.element]}"
+                  data-id="${r.id}">
+            <span>${D.elements[r.element].name}</span>
+            <span>${r.name}</span>
+          </button>
+        `).join("");
+
+        nationTabs.querySelectorAll(".nation-tab").forEach((btn) => {
+          btn.onclick = () => selectRegion(btn.dataset.id);
+        });
+      }
+
+      function selectRegion(regionId) {
+        activeRegionId = regionId;
+        const r = D.regions.find((x) => x.id === regionId) || D.regions[0];
+        document.body.setAttribute("data-theme", r.element);
+        renderNationTabs();
+
+        const scenicHtml = r.scenic.length
+          ? `<div class="scenic-strip">
+              ${r.scenic.map((s, idx) => `<button class="scenic-chip ${idx === 0 ? "active" : ""}" data-img="${s.img}">${s.name}</button>`).join("")}
+             </div>`
+          : "";
+
+        const charCount = D.characters.filter((c) => c.r === r.id).length;
+        nationStage.innerHTML = `
+          <div class="nation-visual" id="nationVisual" style="background-image:url('${r.heroImage}')">
+            <div class="nation-visual-inner">
+              <div style="font-size:12px;letter-spacing:3px;color:var(--gold);margin-bottom:4px;">${r.era} · ${D.elements[r.element].name}之国度</div>
+              <div style="font-family:var(--serif);font-size:22px;color:#fff;">${r.name} · ${r.ideal}</div>
+              ${scenicHtml}
+            </div>
+          </div>
+          <div class="nation-info">
+            <div class="nation-en">${r.en}</div>
+            <div class="nation-name-row">
+              <h3 class="nation-name">${r.name}</h3>
+              <span class="nation-ideal">${r.ideal}</span>
+            </div>
+            <blockquote class="nation-quote">${r.quote}</blockquote>
+            <p class="nation-desc">${r.desc}</p>
+            <div class="nation-meta-line">
+              <span>执政 / 象征：<strong>${r.archon}</strong></span>
+              <span>收录角色：<strong>${charCount} 位</strong></span>
+            </div>
+            <div class="subregion-list">
+              ${r.subregions.map((s) => `<span class="subregion-tag">${s}</span>`).join("")}
+            </div>
+            <div class="nation-actions">
+              <button class="btn-primary" style="padding:9px 18px;font-size:13px;" onclick="jumpToChapter('${r.chapterId}')">阅读主线章节</button>
+              <button class="btn-ghost" style="padding:9px 18px;font-size:13px;" onclick="jumpToRegionChars('${r.id}')">查看${r.name}角色 (${charCount})</button>
+              <a class="btn-ghost" style="padding:9px 18px;font-size:13px;" href="web/maps.html">互动地图</a>
+            </div>
+          </div>
+        `;
+
+        nationStage.querySelectorAll(".scenic-chip").forEach((chip) => {
+          chip.onclick = () => {
+            nationStage.querySelectorAll(".scenic-chip").forEach((c) => c.classList.remove("active"));
+            chip.classList.add("active");
+            document.getElementById("nationVisual").style.backgroundImage = `url('${chip.dataset.img}')`;
+          };
+        });
+      }
+
+      // ---------- 2. Archon Quest Timeline ----------
+      let activeChapterId = "prologue";
+      const timelineRail = document.getElementById("timelineRail");
+      const storyDossier = document.getElementById("storyDossier");
+
+      function renderTimeline() {
+        timelineRail.innerHTML = D.chapters.map((ch) => `
+          <button class="chapter-node ${ch.id === activeChapterId ? "active" : ""}" data-id="${ch.id}">
+            <div class="chapter-node-num"><span>${ch.num}</span><span>${ch.version}</span></div>
+            <div class="chapter-node-title">${ch.title}</div>
+          </button>
+        `).join("");
+
+        timelineRail.querySelectorAll(".chapter-node").forEach((btn) => {
+          btn.onclick = () => selectChapter(btn.dataset.id);
+        });
+      }
+
+      function selectChapter(chapterId) {
+        activeChapterId = chapterId;
+        const ch = D.chapters.find((x) => x.id === chapterId) || D.chapters[0];
+        document.body.setAttribute("data-theme", ch.element);
+        renderTimeline();
+
+        storyDossier.innerHTML = `
+          <div>
+            <div style="font-size:12px;letter-spacing:3px;color:var(--accent);margin-bottom:6px;">${ch.num} · VER ${ch.version}</div>
+            <h3 style="font-family:var(--serif);font-size:30px;color:#fff;margin-bottom:6px;">${ch.title}</h3>
+            <ul class="acts-list">
+              ${ch.acts.map((a) => `<li>${a}</li>`).join("")}
+            </ul>
+            <div class="revelation-card">
+              <small>✦ 世界真相与核心伏笔</small>
+              ${ch.revelation}
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;justify-content:space-between;">
+            <div>
+              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:10px;">剧情脉络</div>
+              <p class="story-summary">${ch.summary}</p>
+              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);">本章核心登场角色（点击查阅档案）</div>
+              <div class="char-chip-row">
+                ${ch.keyChars.map((name) => `<button class="char-chip" onclick="openCharacterByName('${name}')">${name}</button>`).join("")}
+              </div>
+            </div>
+            <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="jumpToNation('${ch.regionId}')">前往对应国度：${REGION_NAMES[ch.regionId]}</button>
+              <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="jumpToRegionChars('${ch.regionId}')">筛选${REGION_NAMES[ch.regionId]}角色</button>
+            </div>
+          </div>
+        `;
+      }
+
+      // ---------- 3. Full Playable Character Roster ----------
+      let fRegion = "all", fElement = "all", fStar = "all", fQuery = "";
+      const regionFilters = document.getElementById("regionFilters");
+      const elementFilters = document.getElementById("elementFilters");
+      const rosterGrid = document.getElementById("rosterGrid");
+      const rosterCount = document.getElementById("rosterCount");
+
+      function renderFilterBars() {
+        const regOrder = ["all", "mondstadt", "liyue", "inazuma", "sumeru", "fontaine", "natlan", "nodkrai", "other"];
+        regionFilters.innerHTML = regOrder.map((rid) => {
+          const cnt = rid === "all" ? D.characters.length : D.characters.filter((c) => c.r === rid).length;
+          return `<button class="f-btn ${fRegion === rid ? "active" : ""}" data-r="${rid}">${REGION_NAMES[rid]} (${cnt})</button>`;
+        }).join("");
+        regionFilters.querySelectorAll(".f-btn").forEach((b) => {
+          b.onclick = () => { fRegion = b.dataset.r; renderFilterBars(); renderRoster(); };
+        });
+
+        const elOrder = ["all", "anemo", "geo", "electro", "dendro", "hydro", "pyro", "cryo"];
+        elementFilters.innerHTML = elOrder.map((eid) => {
+          const label = eid === "all" ? "全元素" : D.elements[eid].name;
+          const dot = eid === "all" ? "" : `<span style="width:8px;height:8px;border-radius:50%;background:${D.elements[eid].color};display:inline-block;"></span>`;
+          return `<button class="f-btn ${fElement === eid ? "active" : ""}" data-e="${eid}">${dot}${label}</button>`;
+        }).join("");
+        elementFilters.querySelectorAll(".f-btn").forEach((b) => {
+          b.onclick = () => { fElement = b.dataset.e; renderFilterBars(); renderRoster(); };
+        });
+      }
+
+      document.getElementById("starFilters").querySelectorAll(".f-btn").forEach((b) => {
+        b.onclick = () => {
+          document.getElementById("starFilters").querySelectorAll(".f-btn").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          fStar = b.dataset.star;
+          renderRoster();
+        };
       });
-    });
+
+      document.getElementById("charSearch").addEventListener("input", (e) => {
+        fQuery = e.target.value.trim().toLowerCase();
+        renderRoster();
+      });
+
+      function renderRoster() {
+        const list = D.characters.filter((c) => {
+          if (fRegion !== "all" && c.r !== fRegion) return false;
+          if (fElement !== "all" && c.e !== fElement) return false;
+          if (fStar !== "all" && String(c.s) !== fStar) return false;
+          if (fQuery && !(c.n.toLowerCase().includes(fQuery) || c.t.toLowerCase().includes(fQuery) || c.w.toLowerCase().includes(fQuery))) return false;
+          return true;
+        });
+
+        rosterCount.textContent = `当前显示 ${list.length} / ${D.characters.length} 位`;
+
+        if (!list.length) {
+          rosterGrid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:48px;color:var(--ink-dim);">未找到符合条件的角色</div>`;
+          return;
+        }
+
+        rosterGrid.innerHTML = list.map((c) => {
+          const el = D.elements[c.e];
+          const artHtml = c.img
+            ? `<div class="c-card-art has-img">
+                 <img src="${c.img}" alt="${c.n}" loading="lazy" />
+                 <span class="c-card-el-badge">${el.name}</span>
+                 <span class="c-card-ver">Ver ${c.v}</span>
+               </div>`
+            : `<div class="c-card-art">
+                 <span class="c-card-el-badge">${el.name} · ${c.w}</span>
+                 <span class="c-card-ver">Ver ${c.v}</span>
+                 <div style="margin-top:26px;font-size:12px;color:var(--ink-dim);">${REGION_NAMES[c.r]}</div>
+                 <div class="c-card-monogram">${c.n[0]}</div>
+               </div>`;
+
+          return `
+            <article class="c-card star-${c.s}" style="--el-color:${el.color};--el-bg:${el.bg};" onclick="openCharacterByName('${c.n}')">
+              ${artHtml}
+              <div class="c-card-body">
+                <div class="c-card-top">
+                  <div class="c-card-name">${c.n}</div>
+                  <div class="c-card-stars ${c.s === 4 ? "s4" : ""}">${"★".repeat(c.s)}</div>
+                </div>
+                <div class="c-card-title">${c.t}</div>
+                <div class="c-card-meta">
+                  <span>${REGION_NAMES[c.r]}</span>
+                  <span>${c.page ? "专属图文页 →" : c.w}</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      // ---------- 4. Character Detail Modal & Cross-Links ----------
+      const modal = document.getElementById("charModal");
+      const modalBody = document.getElementById("charModalBody");
+
+      window.openCharacterByName = function (name) {
+        const c = D.characters.find((x) => x.n === name);
+        if (!c) return;
+        const el = D.elements[c.e];
+        const relatedChapters = D.chapters.filter((ch) => ch.keyChars.includes(c.n));
+        const regionObj = D.regions.find((r) => r.id === c.r);
+
+        modalBody.innerHTML = `
+          <button class="modal-close" onclick="closeCharModal()" aria-label="关闭">×</button>
+          <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-bottom:18px;">
+            ${c.img ? `<img src="${c.img}" alt="${c.n}" style="width:96px;height:126px;object-fit:cover;object-position:center 16%;border-radius:6px;border:1px solid ${el.color};" />` : ""}
+            <div>
+              <span class="element-pill" style="color:${el.color};margin-bottom:8px;">${el.name}元素 · ${"★".repeat(c.s)}</span>
+              <h3 style="font-family:var(--serif);font-size:32px;color:#fff;line-height:1.15;">${c.n}</h3>
+              <div style="font-size:14px;color:var(--gold);margin-top:4px;">${c.t}</div>
+            </div>
+          </div>
+
+          <div class="meta-grid" style="margin:14px 0 18px;">
+            <div class="meta-item"><span>所属国度</span><strong>${REGION_NAMES[c.r]}</strong></div>
+            <div class="meta-item"><span>使用武器</span><strong>${c.w}</strong></div>
+            <div class="meta-item"><span>实装版本</span><strong>Ver ${c.v}</strong></div>
+            <div class="meta-item"><span>元素属性</span><strong style="color:${el.color}">${el.name} (${el.en})</strong></div>
+          </div>
+
+          <p style="font-size:15px;color:#e2ddd3;line-height:1.85;margin-bottom:18px;">${c.bio}</p>
+
+          ${relatedChapters.length ? `
+            <div style="margin-bottom:18px;">
+              <div style="font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:8px;">关联魔神任务主线</div>
+              <div class="char-chip-row">
+                ${relatedChapters.map((ch) => `<button class="char-chip" onclick="closeCharModal();jumpToChapter('${ch.id}')">${ch.num} · ${ch.title}</button>`).join("")}
+              </div>
+            </div>` : ""}
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+            ${c.page ? `<a class="btn-primary" style="padding:9px 20px;font-size:13px;" href="${c.page}">进入${c.n}专属高清设定页 →</a>` : ""}
+            ${regionObj ? `<button class="btn-ghost" style="padding:9px 18px;font-size:13px;" onclick="closeCharModal();jumpToNation('${regionObj.id}')">查看${regionObj.name}风物</button>` : ""}
+          </div>
+        `;
+        modal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      };
+
+      window.closeCharModal = function () {
+        modal.classList.remove("open");
+        document.body.style.overflow = "";
+      };
+
+      modal.addEventListener("click", (e) => { if (e.target === modal) closeCharModal(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeCharModal(); });
+
+      // Cross-section Navigation Helpers
+      window.jumpToNation = function (rid) {
+        selectRegion(rid);
+        document.getElementById("nations").scrollIntoView({ behavior: "smooth" });
+      };
+
+      window.jumpToChapter = function (cid) {
+        selectChapter(cid);
+        document.getElementById("chronicle").scrollIntoView({ behavior: "smooth" });
+      };
+
+      window.jumpToRegionChars = function (rid) {
+        fRegion = rid;
+        fElement = "all";
+        fStar = "all";
+        fQuery = "";
+        document.getElementById("charSearch").value = "";
+        renderFilterBars();
+        renderRoster();
+        document.getElementById("roster").scrollIntoView({ behavior: "smooth" });
+      };
+
+      // Boot
+      selectRegion("liyue");
+      selectChapter("prologue");
+      renderFilterBars();
+      renderRoster();
+    })();
   </script>
 </body>
 </html>
