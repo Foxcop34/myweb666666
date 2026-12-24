@@ -1,36 +1,118 @@
 <!doctype html>
-<html>
+<html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<title>无标题文档</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>烟绯 · 智明无邪 · 角色档案</title>
+  <link rel="stylesheet" href="../assets/css/main.css" />
 </head>
+<body data-theme="pyro">
+  <canvas id="starfield"></canvas>
 
-<body>
-<table width="100%" border="0">
-  <tbody>
-    <tr>
-      <th scope="col"><a href="character.html"><img src="../image/原神logo.png" width="640" height="400" alt=""/></a></th>
-      <th scope="col"><img src="../image/yanfei.jpg" width="1112" height="653" alt=""/></th>
-    </tr>
-    <tr>
-      <td><img src="../image/yanfei-003.png" width="576" height="698" alt=""/></td>
-      <td><img src="../image/yanfei-002.png" width="1155" height="721" alt=""/></td>
-    </tr>
-    <tr>
-      <td>、<img src="../image/yanfei-005.png" width="586" height="496" alt=""/></td>
-      <td><img src="../image/yanfei-004.png" width="1176" height="629" alt=""/></td>
-    </tr>
-    <tr>
-      <td><img src="../image/yanfei-007.png" width="570" height="1199" alt=""/></td>
-      <td><p><img src="../image/yanfei-006.png" width="1157" height="1154" alt=""/></p></td>
-    </tr>
-    <tr>
-      <td colspan="2"><img src="../image/yanfei-008.png" width="1745" height="580" alt=""/></td>
-    </tr>
-    <tr>
-      <td colspan="2">&nbsp;</td>
-    </tr>
-  </tbody>
-</table>
+  <header class="site-nav">
+    <a class="nav-brand" href="../index.html">
+      <span class="nav-brand-dot"></span>
+      <span>提瓦特大陆 · HUST 分校</span>
+    </a>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">首页</a>
+      <a class="nav-link" href="maps.html">提瓦特地图</a>
+      <a class="nav-link active" href="character.html">角色图鉴</a>
+      <a class="nav-link" href="yunjin-001.html">云堇</a>
+      <a class="nav-link" href="keqing-002.html">刻晴</a>
+    </nav>
+  </header>
+
+  <section class="char-hero">
+    <div class="container">
+      <div class="char-banner-grid">
+        <div class="char-portrait-frame" data-lightbox="../image/character/烟妃.jpg" data-caption="烟绯 · 立绘海报">
+          <img src="../image/character/烟妃.jpg" alt="烟绯立绘" />
+        </div>
+        <div>
+          <span class="element-pill" style="color:#ff785a;">🔥 火元素 · 璃月港</span>
+          <h1 class="hero-title" style="text-align:left; font-size:clamp(34px,5vw,54px); margin-bottom:8px;">烟绯</h1>
+          <p style="font-size:17px; color:#fecaca; margin-bottom:14px;">智明无邪 · 璃月港知名律法咨询师</p>
+          <p style="color:#cbd5e1; font-size:15px;">
+            活跃在璃月港的知名律法咨询师，混有仙兽血脉的精明少女。她熟背数万条璃月律典条文，总能在规则的缝隙与契约的条款中，为委托人寻得最合情合理的公平之解。
+          </p>
+
+          <div class="meta-grid">
+            <div class="meta-item"><span>神之眼</span><strong>火 (Pyro)</strong></div>
+            <div class="meta-item"><span>武器类型</span><strong>法器</strong></div>
+            <div class="meta-item"><span>命之座</span><strong>法兽座</strong></div>
+            <div class="meta-item"><span>职业</span><strong>律法咨询师</strong></div>
+          </div>
+
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:20px;">
+            <a class="btn-gold" href="#gallery">查阅高清技能与设定集</a>
+            <a class="btn-outline" href="character.html">← 返回角色图鉴</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" style="padding-top: 16px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-kicker">PYRO ARCHIVE</div>
+        <h2 class="section-title">烟绯 · 设定与技能画廊</h2>
+        <p class="section-desc">修复了原表格强制拉伸变形与多余顿号问题，点击任意图片可全屏灯箱预览。</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei.jpg" data-caption="烟绯 · 角色宣传横幅">
+          <img src="../image/yanfei.jpg" alt="烟绯宣传图" loading="lazy" />
+          <div class="gallery-caption"><span>角色宣传图</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-001.jfif" data-caption="烟绯 · 人物视觉图">
+          <img src="../image/yanfei-001.jfif" alt="烟绯视觉图" loading="lazy" />
+          <div class="gallery-caption"><span>人物视觉图</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-002.png" data-caption="烟绯 · 技能设定 (1)">
+          <img src="../image/yanfei-002.png" alt="烟绯技能1" loading="lazy" />
+          <div class="gallery-caption"><span>技能设定 (1)</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-003.png" data-caption="烟绯 · 技能设定 (2)">
+          <img src="../image/yanfei-003.png" alt="烟绯技能2" loading="lazy" />
+          <div class="gallery-caption"><span>技能设定 (2)</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-004.png" data-caption="烟绯 · 技能设定 (3)">
+          <img src="../image/yanfei-004.png" alt="烟绯技能3" loading="lazy" />
+          <div class="gallery-caption"><span>技能设定 (3)</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-005.png" data-caption="烟绯 · 技能设定 (4)">
+          <img src="../image/yanfei-005.png" alt="烟绯技能4" loading="lazy" />
+          <div class="gallery-caption"><span>技能设定 (4)</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-006.png" data-caption="烟绯 · 天赋与命座 (5)">
+          <img src="../image/yanfei-006.png" alt="烟绯天赋5" loading="lazy" />
+          <div class="gallery-caption"><span>天赋与命座 (5)</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-007.png" data-caption="烟绯 · 细节档案 (6)">
+          <img src="../image/yanfei-007.png" alt="烟绯细节6" loading="lazy" />
+          <div class="gallery-caption"><span>细节档案 (6)</span><span>🔍 放大</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yanfei-008.png" data-caption="烟绯 · 全景横幅 (7)">
+          <img src="../image/yanfei-008.png" alt="烟绯全景7" loading="lazy" />
+          <div class="gallery-caption"><span>全景横幅 (7)</span><span>🔍 放大</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="keqing-002.html">← 上一位：刻晴</a>
+        <a href="character.html">返回角色图鉴</a>
+        <a href="yunjin-001.html">云堇</a>
+      </div>
+      <p>提瓦特大陆 HUST 分校 · 烟绯档案页</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
 </body>
 </html>

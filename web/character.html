@@ -1,36 +1,94 @@
 <!doctype html>
-<html>
+<html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<title>character</title>
-<style type="text/css">
-body,td,th {
-	color: #000000;
-}
-body {
-	background-color: #FFFFFF;
-}
-</style>
-</head><table width="100%" border="5">
-  <tbody>
-    <tr>
-      <th scope="col">back to home&nbsp;</th>
-    </tr>
-  </tbody>
-</table>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>角色图鉴 · 提瓦特大陆 HUST 分校</title>
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body data-theme="geo">
+  <canvas id="starfield"></canvas>
 
+  <header class="site-nav">
+    <a class="nav-brand" href="../index.html">
+      <span class="nav-brand-dot"></span>
+      <span>提瓦特大陆 · HUST 分校</span>
+    </a>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">首页</a>
+      <a class="nav-link" href="maps.html">提瓦特地图</a>
+      <a class="nav-link active" href="character.html">角色图鉴</a>
+    </nav>
+  </header>
 
-<body background="image/背景，主页.jpg"><center>
-  <a href="../index.html"><img src="../image/hello.png" width="100%" height="600" alt=""/></a>
-</center>
-<table width="100%" border="3">
-  <tbody>
-    <tr>
-      <th scope="col"><a href="yunjin-001.html"><img src="../image/character/云瑾.jpg" width="100%" height="1200" alt=""/></a><a href="yunjin-001.html"></a></th>
-      <th scope="col"><a href="yanfei-003.html"><img src="../image/character/烟妃.jpg" width="100%" height="1200" alt=""/></a><a href="yanfei-003.html"></a></th>
-      <th scope="col"><a href="keqing-002.html"><img src="../image/character/刻晴.jpg" width="100%" height="1200" alt=""/></a><a href="keqing-002.html"></a></th>
-    </tr>
-  </tbody>
-</table>
+  <main class="container" style="padding-top: 102px;">
+    <div class="section-header" style="margin-bottom: 30px;">
+      <div class="section-kicker">LIYUE CHARACTER ARCHIVE</div>
+      <h1 class="section-title">璃月角色图鉴</h1>
+      <p class="section-desc">按元素筛选或直接点击角色立绘卡片，进入对应元素视觉主题的专属人物档案页。</p>
+    </div>
+
+    <div class="region-tabs" style="justify-content:center; margin-bottom: 30px;">
+      <button class="region-tab active" data-el="all">全部角色 (3)</button>
+      <button class="region-tab" data-el="geo">◆ 岩元素 · 云堇</button>
+      <button class="region-tab" data-el="electro">⚡ 雷元素 · 刻晴</button>
+      <button class="region-tab" data-el="pyro">🔥 火元素 · 烟绯</button>
+    </div>
+
+    <div class="grid-3" id="charGrid">
+      <a class="char-card reveal" data-el="geo" href="yunjin-001.html" style="--card-accent:#f2bd57;--card-glow:rgba(242,189,87,0.34);">
+        <img src="../image/character/云瑾.jpg" alt="云堇" />
+        <div class="char-card-overlay">
+          <span class="element-pill" style="color:#f2bd57;">◆ 岩 · 长柄武器</span>
+          <div class="char-name">云堇</div>
+          <div class="char-title">红毹婵娟 · 云翰社当家</div>
+          <p class="char-quote">「红毹之上，且听云堇一曲新戏。」点击查看角色定位与技能设定集。</p>
+        </div>
+      </a>
+
+      <a class="char-card reveal" data-el="pyro" href="yanfei-003.html" style="--card-accent:#ff785a;--card-glow:rgba(255,120,90,0.34);">
+        <img src="../image/character/烟妃.jpg" alt="烟绯" />
+        <div class="char-card-overlay">
+          <span class="element-pill" style="color:#ff785a;">🔥 火 · 法器</span>
+          <div class="char-name">烟绯</div>
+          <div class="char-title">智明无邪 · 律法咨询师</div>
+          <p class="char-quote">「律法既是约束，亦是自由的凭证。」点击查阅角色技能与天赋档案。</p>
+        </div>
+      </a>
+
+      <a class="char-card reveal" data-el="electro" href="keqing-002.html" style="--card-accent:#c084fc;--card-glow:rgba(192,132,252,0.36);">
+        <img src="../image/character/刻晴.jpg" alt="刻晴" />
+        <div class="char-card-overlay">
+          <span class="element-pill" style="color:#c084fc;">⚡ 雷 · 单手剑</span>
+          <div class="char-name">刻晴</div>
+          <div class="char-title">霆霓快雨 · 璃月七星玉衡星</div>
+          <p class="char-quote">「帝君已经守护了璃月千年，但下一个千年，也会是如此吗？」点击进入剧情与设定集。</p>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>提瓦特大陆 HUST 分校 · 角色图鉴</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+  <script>
+    const tabs = document.querySelectorAll(".region-tab");
+    const cards = document.querySelectorAll("#charGrid .char-card");
+    tabs.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        tabs.forEach((t) => t.classList.remove("active"));
+        btn.classList.add("active");
+        const el = btn.dataset.el;
+        document.body.setAttribute("data-theme", el === "all" ? "geo" : el);
+        cards.forEach((c) => {
+          c.style.display = (el === "all" || c.dataset.el === el) ? "block" : "none";
+        });
+      });
+    });
+  </script>
 </body>
 </html>

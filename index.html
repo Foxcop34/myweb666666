@@ -1,89 +1,196 @@
 <!doctype html>
-<html>
+<html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<title>提瓦特大陆hust分校</title>
-<style type="text/css">
-body,td,th {
-	color: #000000;
-	background-color: #FFFFFF;
-}
-body {
-	background-image: url(image/%E8%83%8C%E6%99%AF%EF%BC%8C%E4%B8%BB%E9%A1%B5.jpg);
-	background-size: 100% 100%;
-	border-width: 100%;
-}
-a:link {
-	color: #FF0004;
-}
-a:visited {
-	color: #6C6C6C;
-}
-a:hover {
-	color: #0500FF;
-}
-a:active {
-	color: #00FF32;
-}
-#Image6 {
-}
-</style>
-<script type="text/javascript">
-function MM_swapImgRestore() { //v3.0
-  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
-}
-function MM_preloadImages() { //v3.0
-  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
-    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
-    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
-}
-
-function MM_findObj(n, d) { //v4.01
-  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
-    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
-  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
-  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
-  if(!x && d.getElementById) x=d.getElementById(n); return x;
-}
-
-function MM_swapImage() { //v3.0
-  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
-   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
-}
-</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>提瓦特大陆 HUST 分校 · 原神主题风物与角色图鉴</title>
+  <link rel="stylesheet" href="assets/css/main.css" />
 </head>
-<body onLoad="MM_preloadImages('image/QQ图片20210807163346.jpg','image/华科logo.png','image/蒙德城.png','image/背景图.png','image/314.png')">
-<center><table width="200" border="2">
-  <tbody>
-    <tr>
-      <th colspan="4" scope="col"><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image2','','image/QQ图片20210807163346.jpg',1)"><img src="image/hello.png" alt="" width="100%" height="800" id="Image2"></a></th>
-    </tr>
-    <tr>
-      <td><center>
-        <a href="https://wangyuhanabc.gitee.io/cs2109/" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','image/华科logo.png',1)">
-        <img src="image/原神logo.png" width="200" height="200" id="Image6"><img src="image/提瓦特大陆.jpg" width="400" height="400" alt=""/></a>
-      </center></td>
-      <td><center>
-        <a href="web/maps.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image7','','image/蒙德城.png',1)"><img src="image/璃月港.png" alt="" width="400" height="200" id="Image"></a>        <img src="image/地点图鉴.png" width="400" height="200" id="Image7" alt=""/>
-      </center></td>
-      <td><center>
-        <img src="image/人物.png" width="400" height="200" id="Image8" alt=""/><a href="web/character.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','image/背景图.png',1)"><img src="image/绯云坡.png" alt="" width="400" height="200" id="Image3"></a>
-      </center></td>
-      <td><center>
-        <a href="https://foxcop34.github.io/314index/" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image9','','image/314.png',1)"><img src="image/原神logo.png" alt="" width="200" height="200" id="Image9"></a><img src="image/原神logo.png" alt="" width="200" height="200" id="Image4"></center></td>
-    </tr>
-    <tr>
-      <td colspan="4">《原神》（Genshin Impact）是由米哈游研发的一款3D开放世界冒险游戏，于2020年9月28日正式开启公测（iOS、Android、PC），于2021年4月28日登陆PS5平台，于2021年6月9日登陆Epic平台。<br>
-        游戏发生在一个被称作“提瓦特”的幻想世界，玩家会扮演一位名为“旅行者”的神秘角色，在自由的旅行中邂逅性格各异、能力独特的同伴们，一起击败强敌，找回失散的亲人，同时逐步发掘“原神”的真相。<br>
-        2021年12月10日，《原神》获得2021TGA最佳手游奖。</td>
-    </tr>
-    <tr>
-      <td colspan="4">&nbsp;</td>
-    </tr>
-  </tbody>
-</table></center>
+<body data-theme="geo">
+  <canvas id="starfield"></canvas>
 
+  <header class="site-nav">
+    <a class="nav-brand" href="index.html">
+      <span class="nav-brand-dot"></span>
+      <span>提瓦特大陆 · HUST 分校</span>
+    </a>
+    <nav class="nav-links">
+      <a class="nav-link active" href="index.html">首页</a>
+      <a class="nav-link" href="web/maps.html">提瓦特地图</a>
+      <a class="nav-link" href="web/character.html">角色图鉴</a>
+      <a class="nav-link" href="https://wangyuhanabc.gitee.io/cs2109/" target="_blank" rel="noopener">CS2109</a>
+      <a class="nav-link" href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">314 寝室主页</a>
+    </nav>
+  </header>
 
+  <!-- Immersive Hero Banner with Switchable Original Artwork -->
+  <section class="hero">
+    <div class="hero-bg" id="heroBg" style="background-image: url('image/hello.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">✦ 华中科技大学 CS2109 · 大一网页作品现代重制版 ✦</div>
+      <h1 class="hero-title">提瓦特大陆 HUST 分校</h1>
+      <p class="hero-subtitle">
+        跨越蒙德的风与璃月的岩，邂逅性格各异的同伴。保留 2021 年大一课程作业的全部原始图文情怀，以现代响应式暗金星空设计重新演绎。
+      </p>
+      <div class="hero-actions">
+        <a class="btn-gold" href="web/maps.html">✦ 探索互动提瓦特地图</a>
+        <a class="btn-outline" href="web/character.html">进入璃月角色档案 →</a>
+      </div>
+      <div class="hero-switcher" aria-label="切换首屏原画背景">
+        <button class="hero-dot active" data-bg="image/hello.png">星海启程</button>
+        <button class="hero-dot" data-bg="image/QQ图片20210807163346.jpg">尘世闲游</button>
+        <button class="hero-dot" data-bg="image/璃月港.png">璃月千帆</button>
+        <button class="hero-dot" data-bg="image/蒙德城.png">蒙德风城</button>
+      </div>
+    </div>
+  </section>
 
+  <!-- Four Core Portals (Modernized from Original 4-Column Table) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-kicker">TELEPORT WAYPOINTS</div>
+        <h2 class="section-title">传送锚点 · 站内与校园导览</h2>
+        <p class="section-desc">完整保留原主页四大入口，修复固定像素表格变形问题，升级为玻璃态悬浮卡片。</p>
+      </div>
+
+      <div class="grid-4">
+        <a class="glass-card reveal" href="web/maps.html">
+          <div class="card-media">
+            <img src="image/璃月港.png" alt="提瓦特地点图鉴" loading="lazy" />
+            <span class="card-tag">互动地图</span>
+          </div>
+          <div class="card-body">
+            <h3>地点图鉴 · 蒙德与璃月</h3>
+            <p>支持自由缩放、拖拽的提瓦特大地图，收录蒙德城、晨曦酒庄、璃月港、轻策庄等 8 大实景地标。</p>
+            <span class="card-link-hint">展开风物地图 →</span>
+          </div>
+        </a>
+
+        <a class="glass-card reveal" href="web/character.html">
+          <div class="card-media">
+            <img src="image/绯云坡.png" alt="璃月角色图鉴" loading="lazy" />
+            <span class="card-tag">角色档案</span>
+          </div>
+          <div class="card-body">
+            <h3>人物图鉴 · 璃月三姝</h3>
+            <p>云堇、刻晴、烟绯专属元素配色主题档案页，完整呈现故事文本与可点击放大的高清设定画廊。</p>
+            <span class="card-link-hint">查阅角色详情 →</span>
+          </div>
+        </a>
+
+        <a class="glass-card reveal" href="https://wangyuhanabc.gitee.io/cs2109/" target="_blank" rel="noopener">
+          <div class="card-media">
+            <img src="image/提瓦特大陆.jpg" alt="华科 CS2109 班级主页" loading="lazy" />
+            <span class="card-tag">HUST · CS2109</span>
+          </div>
+          <div class="card-body">
+            <h3>华科 CS2109 班级传送门</h3>
+            <p>源自 2021 年秋华中科技大学计算机类新生网页设计作业，记录大一初识前端与代码世界的起点。</p>
+            <span class="card-link-hint">前往班级主页 ↗</span>
+          </div>
+        </a>
+
+        <a class="glass-card reveal" href="https://foxcop34.github.io/314index/" target="_blank" rel="noopener">
+          <div class="card-media">
+            <img src="image/314.png" alt="314 寝室主页" style="object-fit: contain; padding: 18px; background: #10192d;" loading="lazy" />
+            <span class="card-tag">314 寝室</span>
+          </div>
+          <div class="card-body">
+            <h3>314 寝室传送锚点</h3>
+            <p>通往 314 寝室联名主页的专属传送门，保留当年室友们一起写静态网页的青春印记。</p>
+            <span class="card-link-hint">前往 314 主页 ↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Characters Preview -->
+  <section class="section" style="padding-top: 24px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-kicker">CHARACTER ARCHIVE</div>
+        <h2 class="section-title">璃月风雅 · 角色速览</h2>
+        <p class="section-desc">三位人气璃月角色，分别以岩金、雷紫、火红元素光晕呈现。</p>
+      </div>
+
+      <div class="grid-3">
+        <a class="char-card reveal" href="web/yunjin-001.html" style="--card-accent:#f2bd57;--card-glow:rgba(242,189,87,0.32);">
+          <img src="image/character/云瑾.jpg" alt="云堇" loading="lazy" />
+          <div class="char-card-overlay">
+            <span class="element-pill" style="color:#f2bd57;">◆ 岩 · 虹章书真意</span>
+            <div class="char-name">云堇</div>
+            <div class="char-title">红毹婵娟 · 云翰社当家</div>
+            <p class="char-quote">集剧作与演唱能力于一身的璃月戏曲名角，风格自成一派，雅致柔美。</p>
+          </div>
+        </a>
+
+        <a class="char-card reveal" href="web/keqing-002.html" style="--card-accent:#c084fc;--card-glow:rgba(192,132,252,0.34);">
+          <img src="image/character/刻晴.jpg" alt="刻晴" loading="lazy" />
+          <div class="char-card-overlay">
+            <span class="element-pill" style="color:#c084fc;">⚡ 雷 · 金紫定垂緌</span>
+            <div class="char-name">刻晴</div>
+            <div class="char-title">霆霓快雨 · 璃月七星玉衡星</div>
+            <p class="char-quote">掌管土地与建设，坚信人类命运理应由凡人亲手书写与掌控。</p>
+          </div>
+        </a>
+
+        <a class="char-card reveal" href="web/yanfei-003.html" style="--card-accent:#ff785a;--card-glow:rgba(255,120,90,0.32);">
+          <img src="image/character/烟妃.jpg" alt="烟绯" loading="lazy" />
+          <div class="char-card-overlay">
+            <span class="element-pill" style="color:#ff785a;">🔥 火 · 丹书立契</span>
+            <div class="char-name">烟绯</div>
+            <div class="char-title">智明无邪 · 璃月港知名律法咨询师</div>
+            <p class="char-quote">流淌着仙兽血脉的精明少女，于契约与法理的边界游刃有余。</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Worldview Lore Section (Original Text Preserved) -->
+  <section class="section" style="padding-top: 24px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-kicker">ABOUT GENSHIN IMPACT</div>
+        <h2 class="section-title">关于《原神》与提瓦特大陆</h2>
+      </div>
+      <div class="lore-box reveal">
+        <p>《原神》（Genshin Impact）是由米哈游研发的一款 3D 开放世界冒险游戏，于 2020 年 9 月 28 日正式开启公测（iOS、Android、PC），于 2021 年 4 月 28 日登陆 PS5 平台，于 2021 年 6 月 9 日登陆 Epic 平台。</p>
+        <p>游戏发生在一个被称作“提瓦特”的幻想世界，玩家会扮演一位名为“旅行者”的神秘角色，在自由的旅行中邂逅性格各异、能力独特的同伴们，一起击败强敌，找回失散的亲人，同时逐步发掘“原神”的真相。</p>
+        <p>2021 年 12 月 10 日，《原神》获得 2021 TGA 最佳手游奖。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="web/maps.html">提瓦特地图</a>
+        <a href="web/character.html">角色图鉴</a>
+        <a href="web/yunjin-001.html">云堇</a>
+        <a href="web/keqing-002.html">刻晴</a>
+        <a href="web/yanfei-003.html">烟绯</a>
+      </div>
+      <p>提瓦特大陆 HUST 分校 · 2021 大一网页作业 × 2026 现代前端重构版 · 仅供学习与纪念展示</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Hero backdrop switcher (replaces Dreamweaver MM_swapImage)
+    const heroBg = document.getElementById("heroBg");
+    const dots = document.querySelectorAll(".hero-dot");
+    dots.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        dots.forEach((d) => d.classList.remove("active"));
+        btn.classList.add("active");
+        heroBg.style.backgroundImage = `url('${btn.dataset.bg}')`;
+      });
+    });
+  </script>
 </body>
 </html>

@@ -1,60 +1,98 @@
 <!doctype html>
-<html>
+<html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<title>yunjin</title>
-<style type="text/css">
-body,td,th {
-	color: #000000;
-}
-body {
-	background-color: #FFFFFF;
-}
-a:link {
-	color: #FF0004;
-}
-a:visited {
-	color: #585858;
-}
-a:hover {
-	color: #001FFF;
-}
-a:active {
-	color: #00FF0D;
-}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>云堇 · 红毹婵娟 · 角色档案</title>
+  <link rel="stylesheet" href="../assets/css/main.css" />
 </head>
+<body data-theme="geo">
+  <canvas id="starfield"></canvas>
 
-<body><table width="100%" border="5">
-  <tbody>
-    <tr>
-      <th scope="col"><a href="character.html"><img src="../image/原神logo.png" width="100%" height="400" alt=""/></a></th>
-      <th scope="col"><img src="../image/yunjin001.jpg" width="100%" height="300" alt=""/></th>
-    </tr>
-<tr> </tr>
-    <tr> </tr>
-    <tr> </tr>
-    <tr> </tr>
-    <tr>
-      <td colspan="2"><center>
-        <img src="../image/yunjin002.png" width="1190" height="660" alt=""/>
-      </center></td>
-    </tr>
-    <tr>
-      <td colspan="2"><center>
-        <img src="../image/yunjin003.png" width="1211" height="443" alt=""/>
-      </center></td>
-    </tr>
-    <tr>
-      <td colspan="2"><center>
-        <img src="../image/yunjin004.png" width="1219" height="803" alt=""/>
-      </center></td>
-    </tr>
-    <tr>
-      <center><td colspan="2">此网站仅用于作业使用</td></center>
-    </tr>
-  </tbody>
-</table>
+  <header class="site-nav">
+    <a class="nav-brand" href="../index.html">
+      <span class="nav-brand-dot"></span>
+      <span>提瓦特大陆 · HUST 分校</span>
+    </a>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">首页</a>
+      <a class="nav-link" href="maps.html">提瓦特地图</a>
+      <a class="nav-link active" href="character.html">角色图鉴</a>
+      <a class="nav-link" href="keqing-002.html">刻晴</a>
+      <a class="nav-link" href="yanfei-003.html">烟绯</a>
+    </nav>
+  </header>
 
+  <section class="char-hero">
+    <div class="container">
+      <div class="char-banner-grid">
+        <div class="char-portrait-frame" data-lightbox="../image/character/云瑾.jpg" data-caption="云堇 · 立绘海报">
+          <img src="../image/character/云瑾.jpg" alt="云堇立绘" />
+        </div>
+        <div>
+          <span class="element-pill" style="color:#f2bd57;">◆ 岩元素 · 璃月</span>
+          <h1 class="hero-title" style="text-align:left; font-size:clamp(34px,5vw,54px); margin-bottom:8px;">云堇</h1>
+          <p style="font-size:17px; color:var(--gold-bright); margin-bottom:14px;">红毹婵娟 · 云翰社当家</p>
+          <p style="color:#cbd5e1; font-size:15px;">
+            集剧作与演唱能力于一身的璃月戏曲名角。其风格自成一派，雅致柔美，恰如其人。台上扮相端庄优雅、唱腔婉转清越，台下亦喜听摇滚与新潮之声，在传统与现代间自在穿梭。
+          </p>
+
+          <div class="meta-grid">
+            <div class="meta-item"><span>神之眼</span><strong>岩 (Geo)</strong></div>
+            <div class="meta-item"><span>武器类型</span><strong>长柄武器</strong></div>
+            <div class="meta-item"><span>命之座</span><strong>虹章座</strong></div>
+            <div class="meta-item"><span>所属</span><strong>云翰社</strong></div>
+          </div>
+
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:20px;">
+            <a class="btn-gold" href="#gallery">查阅高清技能与设定集</a>
+            <a class="btn-outline" href="character.html">← 返回角色图鉴</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" style="padding-top: 16px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-kicker">OFFICIAL ARCHIVE</div>
+        <h2 class="section-title">云堇 · 设定与技能画廊</h2>
+        <p class="section-desc">点击任意资料图即可开启全屏高清灯箱模式，支持键盘左右方向键切换。</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-lightbox="../image/yunjin001.jpg" data-caption="云堇 · 人物名片">
+          <img src="../image/yunjin001.jpg" alt="云堇人物名片" loading="lazy" />
+          <div class="gallery-caption"><span>人物名片横幅</span><span>🔍 放大查看</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yunjin002.png" data-caption="云堇 · 角色档案与设定 (1)">
+          <img src="../image/yunjin002.png" alt="云堇角色档案1" loading="lazy" />
+          <div class="gallery-caption"><span>角色设定与背景</span><span>🔍 放大查看</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yunjin003.png" data-caption="云堇 · 天赋与技能说明 (2)">
+          <img src="../image/yunjin003.png" alt="云堇天赋技能2" loading="lazy" />
+          <div class="gallery-caption"><span>战斗天赋一览</span><span>🔍 放大查看</span></div>
+        </div>
+        <div class="gallery-item reveal" data-lightbox="../image/yunjin004.png" data-caption="云堇 · 技能展示与细节 (3)">
+          <img src="../image/yunjin004.png" alt="云堇技能展示3" loading="lazy" />
+          <div class="gallery-caption"><span>动作细节与设定图</span><span>🔍 放大查看</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="character.html">返回角色图鉴</a>
+        <a href="keqing-002.html">下一位：刻晴 →</a>
+        <a href="yanfei-003.html">烟绯</a>
+      </div>
+      <p>此网站原为 2021 年大一课程作业，2026 年完成现代响应式重构，仅供学习与纪念使用</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
 </body>
 </html>
